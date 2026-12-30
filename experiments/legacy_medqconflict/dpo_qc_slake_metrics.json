@@ -1,0 +1,11 @@
+{
+ "file_name": "slake_en_test.json",
+ "exact_match_score": 73.68863049095607,
+ "f1_score": 73.68898738054185,
+ "precision": 74.35400516795866,
+ "recall": 73.73166884794792,
+ "bleu_score": 20.763407320324585,
+ "yes_no_accuracy": 81.25,
+ "num_samples": 1061,
+ "elapsed_sec": 287.8317677974701
+}

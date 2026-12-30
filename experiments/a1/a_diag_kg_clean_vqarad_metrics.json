@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_kg_clean_vqarad.json",
+ "exact_match_score": 60.63218390804598,
+ "f1_score": 55.805344081206144,
+ "precision": 60.63218390804598,
+ "recall": 53.93678160919539,
+ "bleu_score": 18.48378133841079,
+ "yes_no_accuracy": 77.46478873239437,
+ "num_samples": 100,
+ "elapsed_sec": 24.507601976394653
+}

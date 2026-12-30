@@ -1,0 +1,19 @@
+# MML2026_Project / MedQConflict
+# Qwen2.5-VL-3B + QLoRA/DPO + diagnostics
+torch>=2.4
+transformers==4.57.6
+accelerate==1.16.0
+peft==0.22.0
+trl>=0.12
+bitsandbytes==0.51.0
+qwen-vl-utils
+datasets
+pillow
+scikit-learn
+scipy
+joblib
+pandas
+nltk
+tabulate
+matplotlib
+tqdm

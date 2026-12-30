@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_quality_low_contrast.json",
+ "exact_match_score": 53.81111111111111,
+ "f1_score": 53.16103896103896,
+ "precision": 55.2,
+ "recall": 52.576190476190476,
+ "bleu_score": 17.25718098117826,
+ "yes_no_accuracy": 92.0,
+ "num_samples": 100,
+ "elapsed_sec": 27.462932348251343
+}

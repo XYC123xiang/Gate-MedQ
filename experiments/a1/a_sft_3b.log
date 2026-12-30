@@ -1,0 +1,58 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.85s/it]
+/root/miniconda3/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+/root/miniconda3/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+trainable params: 37,152,768 || all params: 3,791,775,744 || trainable%: 0.9798
+step 20/996 loss 1.1939 elapsed 68.2s
+step 40/996 loss 0.5387 elapsed 135.7s
+step 60/996 loss 0.5095 elapsed 201.0s
+step 80/996 loss 0.6038 elapsed 268.9s
+step 100/996 loss 0.5098 elapsed 336.8s
+step 120/996 loss 0.5058 elapsed 405.7s
+step 140/996 loss 0.5568 elapsed 470.6s
+step 160/996 loss 0.5651 elapsed 536.9s
+step 180/996 loss 0.6041 elapsed 599.8s
+step 200/996 loss 0.5372 elapsed 664.9s
+step 220/996 loss 0.5778 elapsed 728.3s
+step 240/996 loss 0.4932 elapsed 798.5s
+step 260/996 loss 0.5205 elapsed 866.0s
+step 280/996 loss 0.4712 elapsed 931.3s
+step 300/996 loss 0.5546 elapsed 997.8s
+step 320/996 loss 0.4986 elapsed 1063.6s
+step 340/996 loss 0.4201 elapsed 1135.6s
+step 360/996 loss 0.4714 elapsed 1202.2s
+step 380/996 loss 0.4436 elapsed 1267.7s
+step 400/996 loss 0.3840 elapsed 1335.1s
+step 420/996 loss 0.3754 elapsed 1397.9s
+step 440/996 loss 0.4039 elapsed 1462.6s
+step 460/996 loss 0.4181 elapsed 1534.6s
+step 480/996 loss 0.3781 elapsed 1603.5s
+step 500/996 loss 0.3864 elapsed 1676.2s
+step 520/996 loss 0.4021 elapsed 1745.9s
+step 540/996 loss 0.4179 elapsed 1814.5s
+step 560/996 loss 0.3020 elapsed 1886.3s
+step 580/996 loss 0.3601 elapsed 1956.9s
+step 600/996 loss 0.4019 elapsed 2030.5s
+step 620/996 loss 0.3842 elapsed 2103.4s
+step 640/996 loss 0.3263 elapsed 2179.8s
+step 660/996 loss 0.2606 elapsed 2249.5s
+step 680/996 loss 0.3209 elapsed 2324.3s
+step 700/996 loss 0.3898 elapsed 2393.7s
+step 720/996 loss 0.3285 elapsed 2466.7s
+step 740/996 loss 0.3471 elapsed 2533.3s
+step 760/996 loss 0.3573 elapsed 2615.7s
+step 780/996 loss 0.3807 elapsed 2688.9s
+step 800/996 loss 0.2780 elapsed 2768.7s
+step 820/996 loss 0.3077 elapsed 2851.4s
+step 840/996 loss 0.2907 elapsed 2932.6s
+step 860/996 loss 0.3271 elapsed 3011.9s
+step 880/996 loss 0.3088 elapsed 3092.6s
+step 900/996 loss 0.3458 elapsed 3169.8s
+step 920/996 loss 0.3449 elapsed 3251.2s
+step 940/996 loss 0.2608 elapsed 3336.5s
+step 960/996 loss 0.2915 elapsed 3414.5s
+step 980/996 loss 0.3154 elapsed 3494.7s
+saved final experiments/a_sft_3b/final time 3554.1199457645416

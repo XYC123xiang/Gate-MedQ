@@ -1,0 +1,29 @@
+{
+ "train_n": 1000,
+ "train_clean": 200,
+ "train_corrupt": 800,
+ "cv_auroc": 0.8011250000000001,
+ "cv_auroc_std": 0.023032204016875998,
+ "test_per_corruption": {
+  "gaussian_noise": {
+   "auroc_corrupt": 0.9666,
+   "mean_clean_p": 0.26903037165209676,
+   "mean_corrupt_p": 0.8008221832470761
+  },
+  "gaussian_blur": {
+   "auroc_corrupt": 0.5991000000000001,
+   "mean_clean_p": 0.26903037165209676,
+   "mean_corrupt_p": 0.32393821874291945
+  },
+  "occlusion": {
+   "auroc_corrupt": 0.7949,
+   "mean_clean_p": 0.26903037165209676,
+   "mean_corrupt_p": 0.5204361062787002
+  },
+  "low_contrast": {
+   "auroc_corrupt": 0.9663999999999999,
+   "mean_clean_p": 0.26903037165209676,
+   "mean_corrupt_p": 0.7521095022890141
+  }
+ }
+}

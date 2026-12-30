@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_kg_clean_slake.json",
+ "exact_match_score": 67.71680216802169,
+ "f1_score": 72.32568483644523,
+ "precision": 71.34146341463415,
+ "recall": 74.39024390243902,
+ "bleu_score": 24.245309083324226,
+ "yes_no_accuracy": 81.35593220338984,
+ "num_samples": 100,
+ "elapsed_sec": 26.455719709396362
+}

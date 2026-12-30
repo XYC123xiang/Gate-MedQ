@@ -1,0 +1,31 @@
+{
+ "vqa_rad_train_original": 3064,
+ "vqa_rad_test": 451,
+ "exact_image_question_overlap_train_test": 22,
+ "vqa_rad_train_clean": 3042,
+ "sft_train_clean": 7961,
+ "dpo_pairs_original": 6716,
+ "dpo_pairs_clean": 6715,
+ "removed_examples": [
+  {
+   "image_name": "synpic21044.jpg",
+   "question": "How would you describe the aortopulmonary window?"
+  },
+  {
+   "image_name": "synpic31955.jpg",
+   "question": "Where is the lesion located?"
+  },
+  {
+   "image_name": "synpic40520.jpg",
+   "question": "Is the trachea midline?"
+  },
+  {
+   "image_name": "synpic31256.jpg",
+   "question": "Is the heart enlarged?"
+  },
+  {
+   "image_name": "synpic31256.jpg",
+   "question": "Is the heart enlarged?"
+  }
+ ]
+}

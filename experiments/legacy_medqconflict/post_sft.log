@@ -1,0 +1,102 @@
+SFT process finished
+experiments/sft_full/final
+== SFT evaluation ==
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.34s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.34s/it]
+/root/miniconda3/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[25/1061] 8.2s
+[50/1061] 14.9s
+[75/1061] 24.6s
+[100/1061] 31.7s
+[125/1061] 38.4s
+[150/1061] 44.3s
+[175/1061] 50.5s
+[200/1061] 56.4s
+[225/1061] 62.6s
+[250/1061] 68.1s
+[275/1061] 74.7s
+[300/1061] 80.9s
+[325/1061] 88.3s
+[350/1061] 96.3s
+[375/1061] 103.6s
+[400/1061] 111.6s
+[425/1061] 120.0s
+[450/1061] 126.9s
+[475/1061] 133.9s
+[500/1061] 140.9s
+[525/1061] 148.9s
+[550/1061] 155.7s
+[575/1061] 166.6s
+[600/1061] 175.2s
+[625/1061] 181.9s
+[650/1061] 188.3s
+[675/1061] 194.2s
+[700/1061] 201.7s
+[725/1061] 209.3s
+[750/1061] 219.3s
+[775/1061] 226.1s
+[800/1061] 235.3s
+[825/1061] 244.2s
+[850/1061] 251.0s
+[875/1061] 257.1s
+[900/1061] 264.0s
+[925/1061] 270.2s
+[950/1061] 276.1s
+[975/1061] 284.7s
+[1000/1061] 291.3s
+[1025/1061] 300.0s
+[1050/1061] 308.3s
+/root/autodl-tmp/mml2026/code/third_party/MMedPO/eval/eval_vqa.py:157: SyntaxWarning: invalid escape sequence '\d'
+  period_strip = re.compile("(?!<=\d)(\.)(?!\d)")
+/root/autodl-tmp/mml2026/code/third_party/MMedPO/eval/eval_vqa.py:158: SyntaxWarning: invalid escape sequence '\d'
+  comma_strip = re.compile("(\d)(\,)(\d)")
+{
+ "file_name": "slake_en_test.json",
+ "exact_match_score": 78.33284114679464,
+ "f1_score": 78.44487999207561,
+ "precision": 79.04189737910669,
+ "recall": 78.51535286419008,
+ "bleu_score": 23.01379352650079,
+ "yes_no_accuracy": 81.00961538461539,
+ "num_samples": 1061,
+ "elapsed_sec": 311.0795021057129
+}
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.29s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.41s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.39s/it]
+/root/miniconda3/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[25/451] 7.6s
+[50/451] 16.9s
+[75/451] 25.2s
+[100/451] 32.8s
+[125/451] 40.0s
+[150/451] 46.0s
+[175/451] 53.1s
+[200/451] 59.8s
+[225/451] 66.0s
+[250/451] 74.2s
+[275/451] 81.7s
+[300/451] 88.2s
+[325/451] 97.5s
+[350/451] 105.8s
+[375/451] 112.0s
+[400/451] 118.4s
+[425/451] 125.0s
+[450/451] 134.1s
+{
+ "file_name": "vqarad_test.json",
+ "exact_match_score": 46.9366852886406,
+ "f1_score": 42.63899973397181,
+ "precision": 46.9366852886406,
+ "recall": 41.750465549348235,
+ "bleu_score": 11.875602974070839,
+ "yes_no_accuracy": 83.45588235294117,
+ "num_samples": 451,
+ "elapsed_sec": 134.66648888587952
+}
+== quality agent ==

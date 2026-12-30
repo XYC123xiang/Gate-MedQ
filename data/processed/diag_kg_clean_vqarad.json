@@ -1,0 +1,4027 @@
+[
+ {
+  "qid": "1205",
+  "image_name": "synpic55286.jpg",
+  "image": "images_octomed/synpic55286.jpg",
+  "question": "What lobe of the brain is the lesion located in?",
+  "answer": "Right frontal lobe",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "2949",
+  "image_name": "synpic26764.jpg",
+  "image": "images_octomed/synpic26764.jpg",
+  "question": "Are the lungs hyperinflated?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1393",
+  "image_name": "synpic40520.jpg",
+  "image": "images_octomed/synpic40520.jpg",
+  "question": "Is the trachea located normally?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Trachea"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Trachea",
+    "relation": "component",
+    "tail": "cartilage, muscle, connective tissue, mucosa",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Trachea",
+    "relation": "wall composition",
+    "tail": "mucosa, submucosa, adventitia",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Trachea",
+    "relation": "cell composition",
+    "tail": "ciliated cells, goblet cells, basal cells",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Trachea",
+    "relation": "function",
+    "tail": "gas delivery",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Trachea | component | cartilage, muscle, connective tissue, mucosa\n- Trachea | wall composition | mucosa, submucosa, adventitia\n- Trachea | cell composition | ciliated cells, goblet cells, basal cells\n- Trachea | function | gas delivery",
+  "conflict": false
+ },
+ {
+  "qid": "1540",
+  "image_name": "synpic27576.jpg",
+  "image": "images_octomed/synpic27576.jpg",
+  "question": "Evidence of hemorrhage in the kidneys?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "2839",
+  "image_name": "synpic39141.jpg",
+  "image": "images_octomed/synpic39141.jpg",
+  "question": "Is there a hypodensity located in the liver?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "POS",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2770",
+  "image_name": "synpic38531.jpg",
+  "image": "images_octomed/synpic38531.jpg",
+  "question": "Are pleural opacities located on the left, right, or both sides of the lung?",
+  "answer": "Both",
+  "answer_type": "CLOSED",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1311",
+  "image_name": "synpic53033.jpg",
+  "image": "images_octomed/synpic53033.jpg",
+  "question": "Is the lesion on the left or right side of the brain?",
+  "answer": "Left",
+  "answer_type": "CLOSED",
+  "question_type": "POS",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "1768",
+  "image_name": "synpic50958.jpg",
+  "image": "images_octomed/synpic50958.jpg",
+  "question": "Can a mass in the pancreatic head cause a liver injury?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "OTHER",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "472",
+  "image_name": "synpic49914.jpg",
+  "image": "images_octomed/synpic49914.jpg",
+  "question": "Which lung is abnormal?",
+  "answer": "Right lung",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "787",
+  "image_name": "synpic47737.jpg",
+  "image": "images_octomed/synpic47737.jpg",
+  "question": "Are the brain gyri atrophied?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "1686",
+  "image_name": "synpic38069.jpg",
+  "image": "images_octomed/synpic38069.jpg",
+  "question": "Are the ventricles enlarged?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "275",
+  "image_name": "synpic40272.jpg",
+  "image": "images_octomed/synpic40272.jpg",
+  "question": "Is the left lung field more radioopaque than the right side?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "COLOR",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "842",
+  "image_name": "synpic43648.jpg",
+  "image": "images_octomed/synpic43648.jpg",
+  "question": "Is the esophagus visible?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Esophagus"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Esophagus",
+    "relation": "definition",
+    "tail": "a passage made up of muscles",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Esophagus",
+    "relation": "position",
+    "tail": "connect throat to stomach",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Esophagus",
+    "relation": "effect",
+    "tail": "food delivery",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Esophagus | definition | a passage made up of muscles\n- Esophagus | position | connect throat to stomach\n- Esophagus | effect | food delivery",
+  "conflict": false
+ },
+ {
+  "qid": "1549",
+  "image_name": "synpic59536.jpg",
+  "image": "images_octomed/synpic59536.jpg",
+  "question": "Where are the brain lesions located?",
+  "answer": "Right hemisphere",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "1912",
+  "image_name": "synpic33302.jpg",
+  "image": "images_octomed/synpic33302.jpg",
+  "question": "Is there a pneumothorax present?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pneumothorax"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pneumothorax",
+    "relation": "location",
+    "tail": "Lung",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "description",
+    "tail": "air enters the pleural cavity, causing an accumulation of gas",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "prevention",
+    "tail": "quit smoking, avoid strenuous exercise",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "cause",
+    "tail": "chest injury, lung disease, bullae",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "symptom",
+    "tail": "chest pain, dyspnea",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pneumothorax | location | Lung\n- Pneumothorax | description | air enters the pleural cavity, causing an accumulation of gas\n- Pneumothorax | prevention | quit smoking, avoid strenuous exercise\n- Pneumothorax | cause | chest injury, lung disease, bullae\n- Pneumothorax | symptom | chest pain, dyspnea",
+  "conflict": false
+ },
+ {
+  "qid": "162",
+  "image_name": "synpic16174.jpg",
+  "image": "images_octomed/synpic16174.jpg",
+  "question": "Is the cardiac silhouette less than half the diameter of the diaphragm?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "485",
+  "image_name": "synpic29219.jpg",
+  "image": "images_octomed/synpic29219.jpg",
+  "question": "Does this look like a healthy liver?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2413",
+  "image_name": "synpic33481.jpg",
+  "image": "images_octomed/synpic33481.jpg",
+  "question": "Which lung lobe has the least opacities?",
+  "answer": "Upper left",
+  "answer_type": "OPEN",
+  "question_type": "PRES, POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "713",
+  "image_name": "synpic21604.jpg",
+  "image": "images_octomed/synpic21604.jpg",
+  "question": "Is this image taken above the diaphragm?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "PLANE",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "277",
+  "image_name": "synpic40272.jpg",
+  "image": "images_octomed/synpic40272.jpg",
+  "question": "Is the left lung field more white?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "COLOR",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "42",
+  "image_name": "synpic25821.jpg",
+  "image": "images_octomed/synpic25821.jpg",
+  "question": "Is there evidence of any abnormalities of the lung parenchyma?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "3136",
+  "image_name": "synpic676.jpg",
+  "image": "images_octomed/synpic676.jpg",
+  "question": "Do you see cardiomegaly?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Cardiomegaly"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Cardiomegaly",
+    "relation": "location",
+    "tail": "Heart",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "prevention",
+    "tail": "live healthy, enhance physical fitness",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "description",
+    "tail": "increase of heart volume",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "cause",
+    "tail": "hypertension, dilated cardiomyopathy",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "symptom",
+    "tail": "chest tightness, arrhythmia",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Cardiomegaly | location | Heart\n- Cardiomegaly | prevention | live healthy, enhance physical fitness\n- Cardiomegaly | description | increase of heart volume\n- Cardiomegaly | cause | hypertension, dilated cardiomyopathy\n- Cardiomegaly | symptom | chest tightness, arrhythmia",
+  "conflict": false
+ },
+ {
+  "qid": "756",
+  "image_name": "synpic19118.jpg",
+  "image": "images_octomed/synpic19118.jpg",
+  "question": "What is this lucency amid densities in the right lung?",
+  "answer": "The right bronchus",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "735",
+  "image_name": "synpic45557.jpg",
+  "image": "images_octomed/synpic45557.jpg",
+  "question": "Is the heart size in this image smaller or larger than if the image was taken AP?",
+  "answer": "Smaller",
+  "answer_type": "CLOSED",
+  "question_type": "OTHER",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "186",
+  "image_name": "synpic40272.jpg",
+  "image": "images_octomed/synpic40272.jpg",
+  "question": "is there evidence of pulmonary edema?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pulmonary Edema"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pulmonary Edema",
+    "relation": "location",
+    "tail": "Lung",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pulmonary Edema",
+    "relation": "description",
+    "tail": "pulmonary edema refers to the extravasation of pulmonary tissue fluid from pulmonary capillaries and accumulation in alveoli, pulmonary interstitium and small bronchioles, resulting in severe impairment of pulmonary ventilation and ventilation function.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pulmonary Edema",
+    "relation": "prevention",
+    "tail": "keep warm and cold-proof to avoid getting cold",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pulmonary Edema",
+    "relation": "cause",
+    "tail": "it can be divided into two categories: cardiogenic and non-cardiogenic.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pulmonary Edema",
+    "relation": "symptom",
+    "tail": "dyspnea, cyanosis, sweating, cough",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pulmonary Edema | location | Lung\n- Pulmonary Edema | description | pulmonary edema refers to the extravasation of pulmonary tissue fluid from pulmonary capillaries and accumulation in alveoli, pulmonary interstitium and small bronchioles, resulting in severe impairment of pulmonary ventilation and ventilation function.\n- Pulmonary Edema | prevention | keep warm and cold-proof to avoid getting cold\n- Pulmonary Edema | cause | it can be divided into two categories: cardiogenic and non-cardiogenic.\n- Pulmonary Edema | symptom | dyspnea, cyanosis, sweating, cough",
+  "conflict": false
+ },
+ {
+  "qid": "1009",
+  "image_name": "synpic46539.jpg",
+  "image": "images_octomed/synpic46539.jpg",
+  "question": "Is this a pleural effusion",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pleural Effusion"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pleural Effusion",
+    "relation": "prevention",
+    "tail": "live healthy, enhance physical fitness",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "description",
+    "tail": "excessive fluid accumulation in the pleural cavity",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "cause",
+    "tail": "inflammation, malignant tumor, trauma, etc",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "symptom",
+    "tail": "chest tightness, dyspnea, chest pain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "treatment",
+    "tail": "medical treatment, surgical treatment",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pleural Effusion | prevention | live healthy, enhance physical fitness\n- Pleural Effusion | description | excessive fluid accumulation in the pleural cavity\n- Pleural Effusion | cause | inflammation, malignant tumor, trauma, etc\n- Pleural Effusion | symptom | chest tightness, dyspnea, chest pain\n- Pleural Effusion | treatment | medical treatment, surgical treatment",
+  "conflict": false
+ },
+ {
+  "qid": "600",
+  "image_name": "synpic17664.jpg",
+  "image": "images_octomed/synpic17664.jpg",
+  "question": "Is the diaphragm obscured?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "1602",
+  "image_name": "synpic30273.jpg",
+  "image": "images_octomed/synpic30273.jpg",
+  "question": "The tissue within the hyperattenuating ovoid mass adjacent to the ascending colon is similar in density to what tissue normally found?",
+  "answer": "Adipose tissue",
+  "answer_type": "OPEN",
+  "question_type": "OTHER",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Colon"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Colon",
+    "relation": "definition",
+    "tail": "an important component of the digestive system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Colon",
+    "relation": "function",
+    "tail": "digest food, absorb water, excrete body waste",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Colon | definition | an important component of the digestive system\n- Colon | function | digest food, absorb water, excrete body waste",
+  "conflict": false
+ },
+ {
+  "qid": "1892",
+  "image_name": "synpic34922.jpg",
+  "image": "images_octomed/synpic34922.jpg",
+  "question": "Is there sign of a skull fracture?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Fracture"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Fracture",
+    "relation": "location",
+    "tail": "Skeleton",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "description",
+    "tail": "fracture refers to complete or partial fracture of the continuity of bone structure.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "prevention",
+    "tail": "pay attention to daily life safety",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "cause",
+    "tail": "direct and indirect violence, accumulated strain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "symptom",
+    "tail": "shock, internal bleeding, severe pain",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Fracture | location | Skeleton\n- Fracture | description | fracture refers to complete or partial fracture of the continuity of bone structure.\n- Fracture | prevention | pay attention to daily life safety\n- Fracture | cause | direct and indirect violence, accumulated strain\n- Fracture | symptom | shock, internal bleeding, severe pain",
+  "conflict": false
+ },
+ {
+  "qid": "648",
+  "image_name": "synpic41050.jpg",
+  "image": "images_octomed/synpic41050.jpg",
+  "question": "Where is the ascending colon?",
+  "answer": "Posterior to the appendix",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Colon"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Colon",
+    "relation": "definition",
+    "tail": "an important component of the digestive system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Colon",
+    "relation": "function",
+    "tail": "digest food, absorb water, excrete body waste",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Colon | definition | an important component of the digestive system\n- Colon | function | digest food, absorb water, excrete body waste",
+  "conflict": false
+ },
+ {
+  "qid": "1703",
+  "image_name": "synpic22791.jpg",
+  "image": "images_octomed/synpic22791.jpg",
+  "question": "Is there a hypodense mass in the liver",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2001",
+  "image_name": "synpic47020.jpg",
+  "image": "images_octomed/synpic47020.jpg",
+  "question": "What is wrong with the ventricles?",
+  "answer": "Lateral and third ventricular hydrocephalus",
+  "answer_type": "OPEN",
+  "question_type": "ABN",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "606",
+  "image_name": "synpic24390.jpg",
+  "image": "images_octomed/synpic24390.jpg",
+  "question": "Is the heart wider than more than half the width of the thorax?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "1502",
+  "image_name": "synpic31256.jpg",
+  "image": "images_octomed/synpic31256.jpg",
+  "question": "Is the heart abnormally large?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "302",
+  "image_name": "synpic18319.jpg",
+  "image": "images_octomed/synpic18319.jpg",
+  "question": "Describe the lung abnormalities?",
+  "answer": "Pulmonary nodules",
+  "answer_type": "OPEN",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "36",
+  "image_name": "synpic25821.jpg",
+  "image": "images_octomed/synpic25821.jpg",
+  "question": "Is there a rib fracture?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Fracture"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Fracture",
+    "relation": "location",
+    "tail": "Skeleton",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "description",
+    "tail": "fracture refers to complete or partial fracture of the continuity of bone structure.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "prevention",
+    "tail": "pay attention to daily life safety",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "cause",
+    "tail": "direct and indirect violence, accumulated strain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "symptom",
+    "tail": "shock, internal bleeding, severe pain",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Fracture | location | Skeleton\n- Fracture | description | fracture refers to complete or partial fracture of the continuity of bone structure.\n- Fracture | prevention | pay attention to daily life safety\n- Fracture | cause | direct and indirect violence, accumulated strain\n- Fracture | symptom | shock, internal bleeding, severe pain",
+  "conflict": false
+ },
+ {
+  "qid": "415",
+  "image_name": "synpic31400.jpg",
+  "image": "images_octomed/synpic31400.jpg",
+  "question": "What abnormalities are in the lung apices?",
+  "answer": "Nodular opacities",
+  "answer_type": "OPEN",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1185",
+  "image_name": "synpic21028.jpg",
+  "image": "images_octomed/synpic21028.jpg",
+  "question": "The mass is found in which part of the pancreas?",
+  "answer": "The pancreatic head",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pancreas"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pancreas",
+    "relation": "position",
+    "tail": "transverse the stomach, between the spleen and duodenum",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "shape",
+    "tail": "large slender grape strings",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "component",
+    "tail": "pancreas, islet",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "function",
+    "tail": "reduce blood sugar, promote intestinal protein breakdown",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Pancreas | position | transverse the stomach, between the spleen and duodenum\n- Pancreas | shape | large slender grape strings\n- Pancreas | component | pancreas, islet\n- Pancreas | function | reduce blood sugar, promote intestinal protein breakdown",
+  "conflict": false
+ },
+ {
+  "qid": "222",
+  "image_name": "synpic33422.jpg",
+  "image": "images_octomed/synpic33422.jpg",
+  "question": "Is there a left apical pneumothorax?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pneumothorax"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pneumothorax",
+    "relation": "location",
+    "tail": "Lung",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "description",
+    "tail": "air enters the pleural cavity, causing an accumulation of gas",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "prevention",
+    "tail": "quit smoking, avoid strenuous exercise",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "cause",
+    "tail": "chest injury, lung disease, bullae",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "symptom",
+    "tail": "chest pain, dyspnea",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pneumothorax | location | Lung\n- Pneumothorax | description | air enters the pleural cavity, causing an accumulation of gas\n- Pneumothorax | prevention | quit smoking, avoid strenuous exercise\n- Pneumothorax | cause | chest injury, lung disease, bullae\n- Pneumothorax | symptom | chest pain, dyspnea",
+  "conflict": false
+ },
+ {
+  "qid": "304",
+  "image_name": "synpic18319.jpg",
+  "image": "images_octomed/synpic18319.jpg",
+  "question": "What abnormalities are seen within the lungs?",
+  "answer": "Pulmonary nodules",
+  "answer_type": "OPEN",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "2509",
+  "image_name": "synpic51926.jpg",
+  "image": "images_octomed/synpic51926.jpg",
+  "question": "Is there hydronephrosis in the patient's kidneys?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "1624",
+  "image_name": "synpic57317.jpg",
+  "image": "images_octomed/synpic57317.jpg",
+  "question": "What is the condition in which the ventricles are enlarged as seen in this image?",
+  "answer": "Hydrocephalus",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "780",
+  "image_name": "synpic50949.jpg",
+  "image": "images_octomed/synpic50949.jpg",
+  "question": "What are these opacities anterior to the right kidney?",
+  "answer": "The small intestines",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "1264",
+  "image_name": "synpic16520.jpg",
+  "image": "images_octomed/synpic16520.jpg",
+  "question": "In which two ventricles can calcifications be seen on this CT scan?",
+  "answer": "The 3rd ventricle and the lateral ventricles",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "2834",
+  "image_name": "synpic40500.jpg",
+  "image": "images_octomed/synpic40500.jpg",
+  "question": "Is this an axial view of the brain?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PLANE",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "1082",
+  "image_name": "synpic56388.jpg",
+  "image": "images_octomed/synpic56388.jpg",
+  "question": "Is the brain swollen?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "720",
+  "image_name": "synpic13385.jpg",
+  "image": "images_octomed/synpic13385.jpg",
+  "question": "Is a pneumothorax present in the left apex?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pneumothorax"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pneumothorax",
+    "relation": "location",
+    "tail": "Lung",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "description",
+    "tail": "air enters the pleural cavity, causing an accumulation of gas",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "prevention",
+    "tail": "quit smoking, avoid strenuous exercise",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "cause",
+    "tail": "chest injury, lung disease, bullae",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "symptom",
+    "tail": "chest pain, dyspnea",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pneumothorax | location | Lung\n- Pneumothorax | description | air enters the pleural cavity, causing an accumulation of gas\n- Pneumothorax | prevention | quit smoking, avoid strenuous exercise\n- Pneumothorax | cause | chest injury, lung disease, bullae\n- Pneumothorax | symptom | chest pain, dyspnea",
+  "conflict": false
+ },
+ {
+  "qid": "1007",
+  "image_name": "synpic46539.jpg",
+  "image": "images_octomed/synpic46539.jpg",
+  "question": "Is there fluid in the lung?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1348",
+  "image_name": "synpic40520.jpg",
+  "image": "images_octomed/synpic40520.jpg",
+  "question": "Where is there evidence of a pleural effusion?",
+  "answer": "Right side",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pleural Effusion"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pleural Effusion",
+    "relation": "prevention",
+    "tail": "live healthy, enhance physical fitness",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "description",
+    "tail": "excessive fluid accumulation in the pleural cavity",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "cause",
+    "tail": "inflammation, malignant tumor, trauma, etc",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "symptom",
+    "tail": "chest tightness, dyspnea, chest pain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pleural Effusion",
+    "relation": "treatment",
+    "tail": "medical treatment, surgical treatment",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pleural Effusion | prevention | live healthy, enhance physical fitness\n- Pleural Effusion | description | excessive fluid accumulation in the pleural cavity\n- Pleural Effusion | cause | inflammation, malignant tumor, trauma, etc\n- Pleural Effusion | symptom | chest tightness, dyspnea, chest pain\n- Pleural Effusion | treatment | medical treatment, surgical treatment",
+  "conflict": false
+ },
+ {
+  "qid": "991",
+  "image_name": "synpic18651.jpg",
+  "image": "images_octomed/synpic18651.jpg",
+  "question": "Is there cardiomegaly?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Cardiomegaly"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Cardiomegaly",
+    "relation": "location",
+    "tail": "Heart",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "prevention",
+    "tail": "live healthy, enhance physical fitness",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "description",
+    "tail": "increase of heart volume",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "cause",
+    "tail": "hypertension, dilated cardiomyopathy",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "symptom",
+    "tail": "chest tightness, arrhythmia",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Cardiomegaly | location | Heart\n- Cardiomegaly | prevention | live healthy, enhance physical fitness\n- Cardiomegaly | description | increase of heart volume\n- Cardiomegaly | cause | hypertension, dilated cardiomyopathy\n- Cardiomegaly | symptom | chest tightness, arrhythmia",
+  "conflict": false
+ },
+ {
+  "qid": "224",
+  "image_name": "synpic33422.jpg",
+  "image": "images_octomed/synpic33422.jpg",
+  "question": "Is the outline of visceral pleura visible in the upper left lung field?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1688",
+  "image_name": "synpic38069.jpg",
+  "image": "images_octomed/synpic38069.jpg",
+  "question": "Is the size of the ventricle abnormal?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "1783",
+  "image_name": "synpic37275.jpg",
+  "image": "images_octomed/synpic37275.jpg",
+  "question": "Is there an enhancing lesion in the liver?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "630",
+  "image_name": "synpic24220.jpg",
+  "image": "images_octomed/synpic24220.jpg",
+  "question": "What is the dense mass visualized in the liver?",
+  "answer": "Blood vessel",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2554",
+  "image_name": "synpic19605.jpg",
+  "image": "images_octomed/synpic19605.jpg",
+  "question": "Are the structures in the pancreas cystic or solid?",
+  "answer": "Cystic",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pancreas"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pancreas",
+    "relation": "position",
+    "tail": "transverse the stomach, between the spleen and duodenum",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "shape",
+    "tail": "large slender grape strings",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "component",
+    "tail": "pancreas, islet",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "function",
+    "tail": "reduce blood sugar, promote intestinal protein breakdown",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Pancreas | position | transverse the stomach, between the spleen and duodenum\n- Pancreas | shape | large slender grape strings\n- Pancreas | component | pancreas, islet\n- Pancreas | function | reduce blood sugar, promote intestinal protein breakdown",
+  "conflict": false
+ },
+ {
+  "qid": "11",
+  "image_name": "synpic42202.jpg",
+  "image": "images_octomed/synpic42202.jpg",
+  "question": "Is there evidence of an aortic aneurysm?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Aortic Aneurysm",
+   "Aneurysm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Aneurysm",
+    "relation": "location",
+    "tail": "Artery",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Aneurysm",
+    "relation": "description",
+    "tail": "aneurysms are manifestations of localized or diffuse dilatation or bulging of the arterial wall due to lesions or damage to the arterial wall.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Aneurysm",
+    "relation": "prevention",
+    "tail": "regular exercise, healthy diet",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Aneurysm",
+    "relation": "cause",
+    "tail": "atherosclerosis, injury, infection, immune diseases, congenital arterial wall structural abnormalities",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Aneurysm",
+    "relation": "symptom",
+    "tail": "surface pulsatile mass, severe pain, limb necrosis",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Aneurysm | location | Artery\n- Aneurysm | description | aneurysms are manifestations of localized or diffuse dilatation or bulging of the arterial wall due to lesions or damage to the arterial wall.\n- Aneurysm | prevention | regular exercise, healthy diet\n- Aneurysm | cause | atherosclerosis, injury, infection, immune diseases, congenital arterial wall structural abnormalities\n- Aneurysm | symptom | surface pulsatile mass, severe pain, limb necrosis",
+  "conflict": false
+ },
+ {
+  "qid": "298",
+  "image_name": "synpic33889.jpg",
+  "image": "images_octomed/synpic33889.jpg",
+  "question": "Is the liver normal?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "750",
+  "image_name": "synpic24319.jpg",
+  "image": "images_octomed/synpic24319.jpg",
+  "question": "Is the liver visible in the image?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2335",
+  "image_name": "synpic31962.jpg",
+  "image": "images_octomed/synpic31962.jpg",
+  "question": "Is there free air under the diaphragm?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "40",
+  "image_name": "synpic25821.jpg",
+  "image": "images_octomed/synpic25821.jpg",
+  "question": "Is there any intraparenchymal abnormalities in the lung fields?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "2607",
+  "image_name": "synpic32970.jpg",
+  "image": "images_octomed/synpic32970.jpg",
+  "question": "Is there air present under the diaphragm?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "2515",
+  "image_name": "synpic25105.jpg",
+  "image": "images_octomed/synpic25105.jpg",
+  "question": "Are the kidney present?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "2135",
+  "image_name": "synpic52988.jpg",
+  "image": "images_octomed/synpic52988.jpg",
+  "question": "Is the heart enlarged?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "906",
+  "image_name": "synpic30215.jpg",
+  "image": "images_octomed/synpic30215.jpg",
+  "question": "Are the kidneys normal?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "524",
+  "image_name": "synpic40314.jpg",
+  "image": "images_octomed/synpic40314.jpg",
+  "question": "Is the fat surrounding the pancreas normal?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pancreas"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pancreas",
+    "relation": "position",
+    "tail": "transverse the stomach, between the spleen and duodenum",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "shape",
+    "tail": "large slender grape strings",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "component",
+    "tail": "pancreas, islet",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Pancreas",
+    "relation": "function",
+    "tail": "reduce blood sugar, promote intestinal protein breakdown",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Pancreas | position | transverse the stomach, between the spleen and duodenum\n- Pancreas | shape | large slender grape strings\n- Pancreas | component | pancreas, islet\n- Pancreas | function | reduce blood sugar, promote intestinal protein breakdown",
+  "conflict": false
+ },
+ {
+  "qid": "2144",
+  "image_name": "synpic24967.jpg",
+  "image": "images_octomed/synpic24967.jpg",
+  "question": "Are gallstones identifiable?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Gallstones"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Gallstones",
+    "relation": "location",
+    "tail": "Gallbladder",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Gallstones",
+    "relation": "description",
+    "tail": "cholelithiasis is the most common lesion in the biliary system",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Gallstones",
+    "relation": "prevention",
+    "tail": "healthy diet and exercise",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Gallstones",
+    "relation": "cause",
+    "tail": "obesity, pregnancy, high fat diet",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Gallstones",
+    "relation": "symptom",
+    "tail": "upper abdominal pain, nausea, vomiting",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Gallstones | location | Gallbladder\n- Gallstones | description | cholelithiasis is the most common lesion in the biliary system\n- Gallstones | prevention | healthy diet and exercise\n- Gallstones | cause | obesity, pregnancy, high fat diet\n- Gallstones | symptom | upper abdominal pain, nausea, vomiting",
+  "conflict": false
+ },
+ {
+  "qid": "300",
+  "image_name": "synpic33889.jpg",
+  "image": "images_octomed/synpic33889.jpg",
+  "question": "Is this a typical liver?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "2383",
+  "image_name": "synpic47783.jpg",
+  "image": "images_octomed/synpic47783.jpg",
+  "question": "Is there free air under the diaphragm?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "1781",
+  "image_name": "synpic37275.jpg",
+  "image": "images_octomed/synpic37275.jpg",
+  "question": "Does the liver show an enhancing mass or lesion?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "1500",
+  "image_name": "synpic31256.jpg",
+  "image": "images_octomed/synpic31256.jpg",
+  "question": "Is the heart enlarged?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "1280",
+  "image_name": "synpic26248.jpg",
+  "image": "images_octomed/synpic26248.jpg",
+  "question": "Diaphragm is elevated on which side?",
+  "answer": "Right",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "38",
+  "image_name": "synpic25821.jpg",
+  "image": "images_octomed/synpic25821.jpg",
+  "question": "Is there evidence of any fractures of the ribs?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Fracture"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Fracture",
+    "relation": "location",
+    "tail": "Skeleton",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "description",
+    "tail": "fracture refers to complete or partial fracture of the continuity of bone structure.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "prevention",
+    "tail": "pay attention to daily life safety",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "cause",
+    "tail": "direct and indirect violence, accumulated strain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "symptom",
+    "tail": "shock, internal bleeding, severe pain",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Fracture | location | Skeleton\n- Fracture | description | fracture refers to complete or partial fracture of the continuity of bone structure.\n- Fracture | prevention | pay attention to daily life safety\n- Fracture | cause | direct and indirect violence, accumulated strain\n- Fracture | symptom | shock, internal bleeding, severe pain",
+  "conflict": false
+ },
+ {
+  "qid": "1753",
+  "image_name": "synpic33429.jpg",
+  "image": "images_octomed/synpic33429.jpg",
+  "question": "Is there a pneumothorax present?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Pneumothorax"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Pneumothorax",
+    "relation": "location",
+    "tail": "Lung",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "description",
+    "tail": "air enters the pleural cavity, causing an accumulation of gas",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "prevention",
+    "tail": "quit smoking, avoid strenuous exercise",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "cause",
+    "tail": "chest injury, lung disease, bullae",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Pneumothorax",
+    "relation": "symptom",
+    "tail": "chest pain, dyspnea",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Pneumothorax | location | Lung\n- Pneumothorax | description | air enters the pleural cavity, causing an accumulation of gas\n- Pneumothorax | prevention | quit smoking, avoid strenuous exercise\n- Pneumothorax | cause | chest injury, lung disease, bullae\n- Pneumothorax | symptom | chest pain, dyspnea",
+  "conflict": false
+ },
+ {
+  "qid": "2143",
+  "image_name": "synpic24967.jpg",
+  "image": "images_octomed/synpic24967.jpg",
+  "question": "What are the bright specks in the gallbladder",
+  "answer": "Gallstones",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Gallbladder"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Gallbladder",
+    "relation": "position",
+    "tail": "pear-shaped pouch structure behind right subcostal liver",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "effect",
+    "tail": "concentration and storage of bile",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "component",
+    "tail": "mucosa, muscularis, adventitia",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "function",
+    "tail": "bile can be directly discharged into the intestine to participate in digestive function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "divided into",
+    "tail": "bottom, body, neck and tube",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Gallbladder | position | pear-shaped pouch structure behind right subcostal liver\n- Gallbladder | effect | concentration and storage of bile\n- Gallbladder | component | mucosa, muscularis, adventitia\n- Gallbladder | function | bile can be directly discharged into the intestine to participate in digestive function\n- Gallbladder | divided into | bottom, body, neck and tube",
+  "conflict": false
+ },
+ {
+  "qid": "948",
+  "image_name": "synpic32136.jpg",
+  "image": "images_octomed/synpic32136.jpg",
+  "question": "Is there a verterbral fracture?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Fracture"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Fracture",
+    "relation": "location",
+    "tail": "Skeleton",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "description",
+    "tail": "fracture refers to complete or partial fracture of the continuity of bone structure.",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "prevention",
+    "tail": "pay attention to daily life safety",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "cause",
+    "tail": "direct and indirect violence, accumulated strain",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Fracture",
+    "relation": "symptom",
+    "tail": "shock, internal bleeding, severe pain",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Fracture | location | Skeleton\n- Fracture | description | fracture refers to complete or partial fracture of the continuity of bone structure.\n- Fracture | prevention | pay attention to daily life safety\n- Fracture | cause | direct and indirect violence, accumulated strain\n- Fracture | symptom | shock, internal bleeding, severe pain",
+  "conflict": false
+ },
+ {
+  "qid": "1286",
+  "image_name": "synpic41119.jpg",
+  "image": "images_octomed/synpic41119.jpg",
+  "question": "Where does the L renal vein drain into?",
+  "answer": "IVC",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Vein"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Vein",
+    "relation": "definition",
+    "tail": "vessels that return blood to the heart",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Vein",
+    "relation": "function",
+    "tail": "transport of blood",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Vein | definition | vessels that return blood to the heart\n- Vein | function | transport of blood",
+  "conflict": false
+ },
+ {
+  "qid": "663",
+  "image_name": "synpic45557.jpg",
+  "image": "images_octomed/synpic45557.jpg",
+  "question": "Are the borders of the heart clearly visualized?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "2381",
+  "image_name": "synpic47783.jpg",
+  "image": "images_octomed/synpic47783.jpg",
+  "question": "Is the air under the diaphragm pathologic?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "2662",
+  "image_name": "synpic16407.jpg",
+  "image": "images_octomed/synpic16407.jpg",
+  "question": "Which side of the lungs are hyperinflated?",
+  "answer": "Bilateral lungs",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "1282",
+  "image_name": "synpic26248.jpg",
+  "image": "images_octomed/synpic26248.jpg",
+  "question": "Which side of the diaphragm is elevated?",
+  "answer": "Right",
+  "answer_type": "OPEN",
+  "question_type": "POS",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Diaphragm"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Diaphragm",
+    "relation": "function",
+    "tail": "helping the lungs breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Diaphragm",
+    "relation": "definition",
+    "tail": "separation between thoracic and abdominal cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Diaphragm | function | helping the lungs breathe\n- Diaphragm | definition | separation between thoracic and abdominal cavity",
+  "conflict": false
+ },
+ {
+  "qid": "1542",
+  "image_name": "synpic27576.jpg",
+  "image": "images_octomed/synpic27576.jpg",
+  "question": "Is there any hemorrhage seen within the kidneys?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "2313",
+  "image_name": "synpic25105.jpg",
+  "image": "images_octomed/synpic25105.jpg",
+  "question": "Does the liver look normal?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "596",
+  "image_name": "synpic34449.jpg",
+  "image": "images_octomed/synpic34449.jpg",
+  "question": "Which lung is clearer?",
+  "answer": "Left",
+  "answer_type": "OPEN",
+  "question_type": "POS, PRES",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Lung"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Lung",
+    "relation": "function",
+    "tail": "breathe",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "position",
+    "tail": "pleural",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Lung",
+    "relation": "component",
+    "tail": "bronchi, alveoli, blood vessels, lymphatic vessels",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Lung | function | breathe\n- Lung | position | pleural\n- Lung | component | bronchi, alveoli, blood vessels, lymphatic vessels",
+  "conflict": false
+ },
+ {
+  "qid": "2902",
+  "image_name": "synpic56841.jpg",
+  "image": "images_octomed/synpic56841.jpg",
+  "question": "Is this an axial or saggital view of the brain?",
+  "answer": "Axial",
+  "answer_type": "CLOSED",
+  "question_type": "PLANE",
+  "image_organ": "HEAD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Brain"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Brain",
+    "relation": "component",
+    "tail": "telencephalon, diencephalon",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "definition",
+    "tail": "the most advanced part of the nervous system",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Brain",
+    "relation": "function",
+    "tail": "organs of thinking, regulating all activities in the body",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Brain | component | telencephalon, diencephalon\n- Brain | definition | the most advanced part of the nervous system\n- Brain | function | organs of thinking, regulating all activities in the body",
+  "conflict": false
+ },
+ {
+  "qid": "1419",
+  "image_name": "synpic19853.jpg",
+  "image": "images_octomed/synpic19853.jpg",
+  "question": "How would you measure the length of the kidneys?",
+  "answer": "coronal plane?",
+  "answer_type": "OPEN",
+  "question_type": "OTHER",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "1273",
+  "image_name": "synpic19853.jpg",
+  "image": "images_octomed/synpic19853.jpg",
+  "question": "Are these normal kidney findings?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "3057",
+  "image_name": "synpic31928.jpg",
+  "image": "images_octomed/synpic31928.jpg",
+  "question": "Is the size of the ventricles abnormal?",
+  "answer": "no",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ },
+ {
+  "qid": "608",
+  "image_name": "synpic24390.jpg",
+  "image": "images_octomed/synpic24390.jpg",
+  "question": "How wide is the heart compared to the thorax?",
+  "answer": "It is less than half the width of the thorax",
+  "answer_type": "OPEN",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "1851",
+  "image_name": "synpic29771.jpg",
+  "image": "images_octomed/synpic29771.jpg",
+  "question": "Are there any skeletal joints in the CT?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Joint"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Joint",
+    "relation": "definition",
+    "tail": "connecting points between bone fragments of human bones",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Joint",
+    "relation": "component",
+    "tail": "joint capsule, articular surface, articular cavity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Joint | definition | connecting points between bone fragments of human bones\n- Joint | component | joint capsule, articular surface, articular cavity",
+  "conflict": false
+ },
+ {
+  "qid": "1616",
+  "image_name": "synpic17738.jpg",
+  "image": "images_octomed/synpic17738.jpg",
+  "question": "Is the heart enlarged?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "2137",
+  "image_name": "synpic52988.jpg",
+  "image": "images_octomed/synpic52988.jpg",
+  "question": "Is cardiomegaly present?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Cardiomegaly"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Cardiomegaly",
+    "relation": "location",
+    "tail": "Heart",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "prevention",
+    "tail": "live healthy, enhance physical fitness",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "description",
+    "tail": "increase of heart volume",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "cause",
+    "tail": "hypertension, dilated cardiomyopathy",
+    "source": "en_disease.csv"
+   },
+   {
+    "head": "Cardiomegaly",
+    "relation": "symptom",
+    "tail": "chest tightness, arrhythmia",
+    "source": "en_disease.csv"
+   }
+  ],
+  "kg_text": "- Cardiomegaly | location | Heart\n- Cardiomegaly | prevention | live healthy, enhance physical fitness\n- Cardiomegaly | description | increase of heart volume\n- Cardiomegaly | cause | hypertension, dilated cardiomyopathy\n- Cardiomegaly | symptom | chest tightness, arrhythmia",
+  "conflict": false
+ },
+ {
+  "qid": "319",
+  "image_name": "synpic40464.jpg",
+  "image": "images_octomed/synpic40464.jpg",
+  "question": "How would you describe the spleen abnormality",
+  "answer": "hypodense lesion",
+  "answer_type": "OPEN",
+  "question_type": "ATTRIB",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Spleen"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Spleen",
+    "relation": "nature",
+    "tail": "immune organ",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Spleen",
+    "relation": "position",
+    "tail": "relative to 9-11 ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Spleen",
+    "relation": "function",
+    "tail": "improve the body's immunity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Spleen | nature | immune organ\n- Spleen | position | relative to 9-11 ribs\n- Spleen | function | improve the body's immunity",
+  "conflict": false
+ },
+ {
+  "qid": "728",
+  "image_name": "synpic24220.jpg",
+  "image": "images_octomed/synpic24220.jpg",
+  "question": "Are the kidneys present in this image?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "629",
+  "image_name": "synpic24220.jpg",
+  "image": "images_octomed/synpic24220.jpg",
+  "question": "Is the gallbladder present?",
+  "answer": "Yes",
+  "answer_type": "CLOSED",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Gallbladder"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Gallbladder",
+    "relation": "position",
+    "tail": "pear-shaped pouch structure behind right subcostal liver",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "effect",
+    "tail": "concentration and storage of bile",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "component",
+    "tail": "mucosa, muscularis, adventitia",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "function",
+    "tail": "bile can be directly discharged into the intestine to participate in digestive function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Gallbladder",
+    "relation": "divided into",
+    "tail": "bottom, body, neck and tube",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Gallbladder | position | pear-shaped pouch structure behind right subcostal liver\n- Gallbladder | effect | concentration and storage of bile\n- Gallbladder | component | mucosa, muscularis, adventitia\n- Gallbladder | function | bile can be directly discharged into the intestine to participate in digestive function\n- Gallbladder | divided into | bottom, body, neck and tube",
+  "conflict": false
+ },
+ {
+  "qid": "908",
+  "image_name": "synpic30215.jpg",
+  "image": "images_octomed/synpic30215.jpg",
+  "question": "Do the kidneys appear to be normal?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Kidney"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Kidney",
+    "relation": "position",
+    "tail": "both sides of the spine, close to the posterior abdominal wall",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "shape",
+    "tail": "faba bean",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Kidney",
+    "relation": "function",
+    "tail": "discharge waste, adjust water and osmotic pressure balance",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Kidney | position | both sides of the spine, close to the posterior abdominal wall\n- Kidney | shape | faba bean\n- Kidney | function | discharge waste, adjust water and osmotic pressure balance",
+  "conflict": false
+ },
+ {
+  "qid": "321",
+  "image_name": "synpic40464.jpg",
+  "image": "images_octomed/synpic40464.jpg",
+  "question": "What is abnormal about the spleen?",
+  "answer": "hypodense lesion",
+  "answer_type": "OPEN",
+  "question_type": "ATTRIB",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Spleen"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Spleen",
+    "relation": "nature",
+    "tail": "immune organ",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Spleen",
+    "relation": "position",
+    "tail": "relative to 9-11 ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Spleen",
+    "relation": "function",
+    "tail": "improve the body's immunity",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Spleen | nature | immune organ\n- Spleen | position | relative to 9-11 ribs\n- Spleen | function | improve the body's immunity",
+  "conflict": false
+ },
+ {
+  "qid": "1618",
+  "image_name": "synpic17738.jpg",
+  "image": "images_octomed/synpic17738.jpg",
+  "question": "Is the heart abnormally large?",
+  "answer": "No",
+  "answer_type": "CLOSED",
+  "question_type": "SIZE",
+  "image_organ": "CHEST",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Heart"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Heart",
+    "relation": "component",
+    "tail": "myocardium",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "four chambers",
+    "tail": "left atrium, left ventricle, right atrium, right ventricle",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "length",
+    "tail": "about 15cm",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "weight",
+    "tail": "about 250g",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Heart",
+    "relation": "number of heartbeats per year",
+    "tail": "36 million times",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Heart | component | myocardium\n- Heart | four chambers | left atrium, left ventricle, right atrium, right ventricle\n- Heart | length | about 15cm\n- Heart | weight | about 250g\n- Heart | number of heartbeats per year | 36 million times",
+  "conflict": false
+ },
+ {
+  "qid": "2311",
+  "image_name": "synpic25105.jpg",
+  "image": "images_octomed/synpic25105.jpg",
+  "question": "Are liver findings normal?",
+  "answer": "yes",
+  "answer_type": "CLOSED",
+  "question_type": "ABN",
+  "image_organ": "ABD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Liver"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Liver",
+    "relation": "definition",
+    "tail": "an organ in the body that has a predominant metabolic function",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "position",
+    "tail": "right upper abdomen, hidden under diaphragm and deep ribs",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "texture",
+    "tail": "normal liver is reddish brown with soft texture",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "weight",
+    "tail": "adults have liver weights equivalent to 2% of their body weight",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Liver",
+    "relation": "function",
+    "tail": "biotransformation, detoxification",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Liver | definition | an organ in the body that has a predominant metabolic function\n- Liver | position | right upper abdomen, hidden under diaphragm and deep ribs\n- Liver | texture | normal liver is reddish brown with soft texture\n- Liver | weight | adults have liver weights equivalent to 2% of their body weight\n- Liver | function | biotransformation, detoxification",
+  "conflict": false
+ },
+ {
+  "qid": "1284",
+  "image_name": "synpic41119.jpg",
+  "image": "images_octomed/synpic41119.jpg",
+  "question": "Where does the L renal vein connect to",
+  "answer": "IVC",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "ABD",
+  "phrase_type": "freeform",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Vein"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Vein",
+    "relation": "definition",
+    "tail": "vessels that return blood to the heart",
+    "source": "en_organ.csv"
+   },
+   {
+    "head": "Vein",
+    "relation": "function",
+    "tail": "transport of blood",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Vein | definition | vessels that return blood to the heart\n- Vein | function | transport of blood",
+  "conflict": false
+ },
+ {
+  "qid": "1622",
+  "image_name": "synpic57317.jpg",
+  "image": "images_octomed/synpic57317.jpg",
+  "question": "The condition in which a patient has enlarged ventricles as seen in this image?",
+  "answer": "Hydrocephalus",
+  "answer_type": "OPEN",
+  "question_type": "PRES",
+  "image_organ": "HEAD",
+  "phrase_type": "para",
+  "dataset": "vqa_rad",
+  "kg_entities": [
+   "Ventricle"
+  ],
+  "kg_evidence": [
+   {
+    "head": "Ventricle",
+    "relation": "definition",
+    "tail": "lacunae within the brain",
+    "source": "en_organ.csv"
+   }
+  ],
+  "kg_text": "- Ventricle | definition | lacunae within the brain",
+  "conflict": false
+ }
+]

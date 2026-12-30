@@ -1,0 +1,35 @@
+{
+ "trained": {
+  "n": 23883,
+  "pos": 7961,
+  "qtypes": 35
+ },
+ "changed": 3,
+ "initial": {
+  "file_name": "initial",
+  "exact_match_score": 41.50000000000001,
+  "f1_score": 40.85454545454546,
+  "precision": 42.50000000000001,
+  "recall": 40.27619047619047,
+  "bleu_score": 11.815790144560905,
+  "yes_no_accuracy": 88.0
+ },
+ "repaired": {
+  "file_name": "repaired",
+  "exact_match_score": 45.83333333333333,
+  "f1_score": 45.154545454545456,
+  "precision": 46.83333333333333,
+  "recall": 44.67619047619048,
+  "bleu_score": 12.908951845672947,
+  "yes_no_accuracy": 84.0
+ },
+ "verifier_gated": {
+  "file_name": "verifier_gated",
+  "exact_match_score": 42.166666666666664,
+  "f1_score": 41.654545454545456,
+  "precision": 43.166666666666664,
+  "recall": 41.27619047619047,
+  "bleu_score": 12.14412816625747,
+  "yes_no_accuracy": 88.0
+ }
+}

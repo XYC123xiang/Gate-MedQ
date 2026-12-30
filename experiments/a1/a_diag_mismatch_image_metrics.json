@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_mismatch_image.json",
+ "exact_match_score": 20.133333333333333,
+ "f1_score": 19.615384615384617,
+ "precision": 20.133333333333333,
+ "recall": 19.3,
+ "bleu_score": 5.2918071197165775,
+ "yes_no_accuracy": 70.0,
+ "num_samples": 100,
+ "elapsed_sec": 24.36455273628235
+}

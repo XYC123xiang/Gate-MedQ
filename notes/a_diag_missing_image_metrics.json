@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_missing_image.json",
+ "exact_match_score": 17.9,
+ "f1_score": 16.950937950937952,
+ "precision": 17.9,
+ "recall": 16.533333333333335,
+ "bleu_score": 5.645288441551774,
+ "yes_no_accuracy": 56.00000000000001,
+ "num_samples": 100,
+ "elapsed_sec": 24.304799556732178
+}

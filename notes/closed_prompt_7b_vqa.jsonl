@@ -1,0 +1,272 @@
+{"qid": "11", "dataset": "vqa_rad", "question": "Is there evidence of an aortic aneurysm?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "13", "dataset": "vqa_rad", "question": "Is there airspace consolidation on the left side?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "14", "dataset": "vqa_rad", "question": "Is this an axial plane?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "22", "dataset": "vqa_rad", "question": "Is there vascular pathology in this image?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "24", "dataset": "vqa_rad", "question": "Is there cardiomyopathy?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "32", "dataset": "vqa_rad", "question": "Are >12 ribs present in the image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "34", "dataset": "vqa_rad", "question": "does this represent adequate inspiratory effort?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "36", "dataset": "vqa_rad", "question": "Is there a rib fracture?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "38", "dataset": "vqa_rad", "question": "Is there evidence of any fractures of the ribs?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "40", "dataset": "vqa_rad", "question": "Is there any intraparenchymal abnormalities in the lung fields?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "42", "dataset": "vqa_rad", "question": "Is there evidence of any abnormalities of the lung parenchyma?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "46", "dataset": "vqa_rad", "question": "Is there evidence of small bowel obstruction on this image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "47", "dataset": "vqa_rad", "question": "Is there small bowel thickening present?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "49", "dataset": "vqa_rad", "question": "was the patient positioned appropriately \twithout tilting?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "86", "dataset": "vqa_rad", "question": "is the small bowel appropriately identified with GI contrast?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "87", "dataset": "vqa_rad", "question": "Is there a small bowel obstruction?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "121", "dataset": "vqa_rad", "question": "Are there hyper attenuating material along the aortic walls?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "123", "dataset": "vqa_rad", "question": "are there calcifications present on the abdominal aorta?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "158", "dataset": "vqa_rad", "question": "Does this patient have evidence of pneumoperitoneum?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "160", "dataset": "vqa_rad", "question": "Is there evidence of air in the peritoneal cavity?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "162", "dataset": "vqa_rad", "question": "Is the cardiac silhouette less than half the diameter of the diaphragm?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "164", "dataset": "vqa_rad", "question": "Is the cardiac silhouette within normal size limits?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "178", "dataset": "vqa_rad", "question": "Is there narrowing of the cardiac contour?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "180", "dataset": "vqa_rad", "question": "is the cardiac silhouette small/stretched", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "186", "dataset": "vqa_rad", "question": "is there evidence of pulmonary edema?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "188", "dataset": "vqa_rad", "question": "Is there enlargement of the pulmonary vasculature?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "198", "dataset": "vqa_rad", "question": "Is the cardiac contour normal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "200", "dataset": "vqa_rad", "question": "Is the cardiac silhouette less than half the lateral diameter of the chest wall?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "222", "dataset": "vqa_rad", "question": "Is there a left apical pneumothorax?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "224", "dataset": "vqa_rad", "question": "Is the outline of visceral pleura visible in the upper left lung field?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "239", "dataset": "vqa_rad", "question": "is there slight dilation of the right renal pelvis?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "241", "dataset": "vqa_rad", "question": "Is there enlargement of the right renal pelvis?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "269", "dataset": "vqa_rad", "question": "Has the midline of the mediastinum shifted?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "271", "dataset": "vqa_rad", "question": "Is there a mediastinal shift?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "275", "dataset": "vqa_rad", "question": "Is the left lung field more radioopaque than the right side?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "277", "dataset": "vqa_rad", "question": "Is the left lung field more white?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "298", "dataset": "vqa_rad", "question": "Is the liver normal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "300", "dataset": "vqa_rad", "question": "Is this a typical liver?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "310", "dataset": "vqa_rad", "question": "Is this in the posterior anterior plane?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "335", "dataset": "vqa_rad", "question": "Is the image of the gastrointestinal system?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "401", "dataset": "vqa_rad", "question": "Are there multiple or just 1 metastatic focus?", "gt_answer": "one", "answer_type": "CLOSED", "answer": "Multiple"}
+{"qid": "423", "dataset": "vqa_rad", "question": "Are the lungs normal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "425", "dataset": "vqa_rad", "question": "Is the image study normal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "429", "dataset": "vqa_rad", "question": "Are the lesions ring-enhancing?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "475", "dataset": "vqa_rad", "question": "Is the mass calcified?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "485", "dataset": "vqa_rad", "question": "Does this look like a healthy liver?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "487", "dataset": "vqa_rad", "question": "Is the liver normal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "493", "dataset": "vqa_rad", "question": "Is this a normal x ray?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "495", "dataset": "vqa_rad", "question": "Is the right hemidiaphragm normal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "513", "dataset": "vqa_rad", "question": "Is this in a coronal plane?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "522", "dataset": "vqa_rad", "question": "Is the surrounding phlegmon normal?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "524", "dataset": "vqa_rad", "question": "Is the fat surrounding the pancreas normal?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "531", "dataset": "vqa_rad", "question": "Are lung markings present in the entire thoracic cavity?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "532", "dataset": "vqa_rad", "question": "Is there a pneumothorax present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "557", "dataset": "vqa_rad", "question": "Is there more than one organ system present in the image?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "573", "dataset": "vqa_rad", "question": "Is there more than one intussusception present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "598", "dataset": "vqa_rad", "question": "Is the diaphragm clearly visualized on both sides of the thorax?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "600", "dataset": "vqa_rad", "question": "Is the diaphragm obscured?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "606", "dataset": "vqa_rad", "question": "Is the heart wider than more than half the width of the thorax?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "610", "dataset": "vqa_rad", "question": "Is there evidence of subdiaphragmatic free air on the left?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "612", "dataset": "vqa_rad", "question": "Is the free air under the left hemidiaphragm pathologic?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "629", "dataset": "vqa_rad", "question": "Is the gallbladder present?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "633", "dataset": "vqa_rad", "question": "Is there free air in the supraclavicular fossae?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "663", "dataset": "vqa_rad", "question": "Are the borders of the heart clearly visualized?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "711", "dataset": "vqa_rad", "question": "Is there subcutaneous air present in the right neck?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "713", "dataset": "vqa_rad", "question": "Is this image taken above the diaphragm?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "720", "dataset": "vqa_rad", "question": "Is a pneumothorax present in the left apex?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "728", "dataset": "vqa_rad", "question": "Are the kidneys present in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "733", "dataset": "vqa_rad", "question": "Is the colon more prominent on the patient's right or left side?", "gt_answer": "Left", "answer_type": "CLOSED", "answer": "Right"}
+{"qid": "735", "dataset": "vqa_rad", "question": "Is the heart size in this image smaller or larger than if the image was taken AP?", "gt_answer": "Smaller", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "750", "dataset": "vqa_rad", "question": "Is the liver visible in the image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "751", "dataset": "vqa_rad", "question": "Is this an axial image?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "759", "dataset": "vqa_rad", "question": "Are the temporal bones fractured?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "763", "dataset": "vqa_rad", "question": "Is there consolidation in the lungs?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "787", "dataset": "vqa_rad", "question": "Are the brain gyri atrophied?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "790", "dataset": "vqa_rad", "question": "Is the anatomy of the brain gyri affected?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "797", "dataset": "vqa_rad", "question": "Is this an AP image?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "811", "dataset": "vqa_rad", "question": "Is this a CT image?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "814", "dataset": "vqa_rad", "question": "Is there leakage of blood?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "821", "dataset": "vqa_rad", "question": "Is there herniation?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "840", "dataset": "vqa_rad", "question": "Can you see the esophagus in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "842", "dataset": "vqa_rad", "question": "Is the esophagus visible?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "844", "dataset": "vqa_rad", "question": "Is this supratentorial or infratentorial?", "gt_answer": "supratentorial", "answer_type": "CLOSED", "answer": "Supratentorial"}
+{"qid": "874", "dataset": "vqa_rad", "question": "Is this modality safe for pregnant women?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "900", "dataset": "vqa_rad", "question": "Can fluids be highlighted with this modality?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "906", "dataset": "vqa_rad", "question": "Are the kidneys normal?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "908", "dataset": "vqa_rad", "question": "Do the kidneys appear to be normal?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "910", "dataset": "vqa_rad", "question": "Are the lateral ventricles visible?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "912", "dataset": "vqa_rad", "question": "Can the lateral ventricles be seen?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "925", "dataset": "vqa_rad", "question": "Does this mass likely represent a neoplastic process?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "926", "dataset": "vqa_rad", "question": "IS this a neoplastic process?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "946", "dataset": "vqa_rad", "question": "Is the vertebrae fractured?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "948", "dataset": "vqa_rad", "question": "Is there a verterbral fracture?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "950", "dataset": "vqa_rad", "question": "Can you evaluate a mediastinum in the shown image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "951", "dataset": "vqa_rad", "question": "Is the mediastinum visualized?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "979", "dataset": "vqa_rad", "question": "Do you see hylar lymphadenopathy in this image?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "981", "dataset": "vqa_rad", "question": "is there hylar lymphadenopathy?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "983", "dataset": "vqa_rad", "question": "Is there a widened mediastinum?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "985", "dataset": "vqa_rad", "question": "Is the mediastinum wider than normal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "989", "dataset": "vqa_rad", "question": "is the heart enlarged?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "991", "dataset": "vqa_rad", "question": "Is there cardiomegaly?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1007", "dataset": "vqa_rad", "question": "Is there fluid in the lung?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1009", "dataset": "vqa_rad", "question": "Is this a pleural effusion", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1011", "dataset": "vqa_rad", "question": "Is mass effect present?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1013", "dataset": "vqa_rad", "question": "Is there mass effect?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1046", "dataset": "vqa_rad", "question": "is there a mass", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1048", "dataset": "vqa_rad", "question": "Is a mass present in this xray?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1080", "dataset": "vqa_rad", "question": "is there brain edema", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1082", "dataset": "vqa_rad", "question": "Is the brain swollen?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1116", "dataset": "vqa_rad", "question": "are there increased vascular markings", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1118", "dataset": "vqa_rad", "question": "Are the vascular markings increased?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1209", "dataset": "vqa_rad", "question": "Is this an MRI?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "1210", "dataset": "vqa_rad", "question": "Does this patient have a pneumothorax?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1238", "dataset": "vqa_rad", "question": "Is this an MRI or a CT scan?", "gt_answer": "MRI", "answer_type": "CLOSED", "answer": "MRI"}
+{"qid": "1259", "dataset": "vqa_rad", "question": "Can the optic nerve be visualized in this MRI image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1266", "dataset": "vqa_rad", "question": "Does this patient have pneumomediastinum?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1268", "dataset": "vqa_rad", "question": "Is this a coronal view?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "1273", "dataset": "vqa_rad", "question": "Are these normal kidney findings?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1307", "dataset": "vqa_rad", "question": "Does the lesion appear to be wedge-shaped?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1309", "dataset": "vqa_rad", "question": "Is the lesion wedge-shaped?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1311", "dataset": "vqa_rad", "question": "Is the lesion on the left or right side of the brain?", "gt_answer": "Left", "answer_type": "CLOSED", "answer": "Right"}
+{"qid": "1375", "dataset": "vqa_rad", "question": "Is there an acute infarction?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1377", "dataset": "vqa_rad", "question": "Is this consistent with an acute infarction?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1379", "dataset": "vqa_rad", "question": "Is this a CT?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1393", "dataset": "vqa_rad", "question": "Is the trachea located normally?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1395", "dataset": "vqa_rad", "question": "Is the trachea midline?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1409", "dataset": "vqa_rad", "question": "Is this the axial plane?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1456", "dataset": "vqa_rad", "question": "Is this a CT of the abdomen?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1492", "dataset": "vqa_rad", "question": "Is the patient a female or male?", "gt_answer": "Female", "answer_type": "CLOSED", "answer": "Male"}
+{"qid": "1500", "dataset": "vqa_rad", "question": "Is the heart enlarged?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1502", "dataset": "vqa_rad", "question": "Is the heart abnormally large?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1506", "dataset": "vqa_rad", "question": "Is this image showing the chest?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1540", "dataset": "vqa_rad", "question": "Evidence of hemorrhage in the kidneys?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1542", "dataset": "vqa_rad", "question": "Is there any hemorrhage seen within the kidneys?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1548", "dataset": "vqa_rad", "question": "Is this a T1 weighted MRI?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1616", "dataset": "vqa_rad", "question": "Is the heart enlarged?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1618", "dataset": "vqa_rad", "question": "Is the heart abnormally large?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1678", "dataset": "vqa_rad", "question": "Is free air present in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1680", "dataset": "vqa_rad", "question": "Is there free air in the abdomen?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1686", "dataset": "vqa_rad", "question": "Are the ventricles enlarged?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1688", "dataset": "vqa_rad", "question": "Is the size of the ventricle abnormal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1703", "dataset": "vqa_rad", "question": "Is there a hypodense mass in the liver", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1721", "dataset": "vqa_rad", "question": "Is this patient male or female?", "gt_answer": "Female", "answer_type": "CLOSED", "answer": "Male"}
+{"qid": "1736", "dataset": "vqa_rad", "question": "Is the trachea normal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1738", "dataset": "vqa_rad", "question": "Is the trachea midline?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1753", "dataset": "vqa_rad", "question": "Is there a pneumothorax present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1755", "dataset": "vqa_rad", "question": "Is there free air in the thorax?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1768", "dataset": "vqa_rad", "question": "Can a mass in the pancreatic head cause a liver injury?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1781", "dataset": "vqa_rad", "question": "Does the liver show an enhancing mass or lesion?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1783", "dataset": "vqa_rad", "question": "Is there an enhancing lesion in the liver?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1850", "dataset": "vqa_rad", "question": "Is this a coronal section?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1851", "dataset": "vqa_rad", "question": "Are there any skeletal joints in the CT?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1867", "dataset": "vqa_rad", "question": "Can a patient with a metal implant get a CXR?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "1872", "dataset": "vqa_rad", "question": "Is the lesion on the left or right?", "gt_answer": "Right", "answer_type": "CLOSED", "answer": "Left"}
+{"qid": "1888", "dataset": "vqa_rad", "question": "Are there skull fractures present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1890", "dataset": "vqa_rad", "question": "Is the skull fractured?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1892", "dataset": "vqa_rad", "question": "Is there sign of a skull fracture?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1894", "dataset": "vqa_rad", "question": "Is the skull fractured?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1910", "dataset": "vqa_rad", "question": "Does this image show a pneumothorax?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1912", "dataset": "vqa_rad", "question": "Is there a pneumothorax present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1930", "dataset": "vqa_rad", "question": "Are the hemidiaphragms flattened?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1932", "dataset": "vqa_rad", "question": "Is the diaphragm flat on either side?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "1943", "dataset": "vqa_rad", "question": "Is there any abnormality in this image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1945", "dataset": "vqa_rad", "question": "Are there lesions in this image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "1951", "dataset": "vqa_rad", "question": "Is this an MRI?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "no"}
+{"qid": "1968", "dataset": "vqa_rad", "question": "Are there clearly defined cardiac borders in this image?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2005", "dataset": "vqa_rad", "question": "Is there a localized mass?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2007", "dataset": "vqa_rad", "question": "Is there a focal mass present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2035", "dataset": "vqa_rad", "question": "Is there air trapped in the body?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2037", "dataset": "vqa_rad", "question": "Is there free air present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2043", "dataset": "vqa_rad", "question": "Are there pulmonary findings?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2045", "dataset": "vqa_rad", "question": "Is there any abnormality in the lungs?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2082", "dataset": "vqa_rad", "question": "Are there abnormal findings?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2084", "dataset": "vqa_rad", "question": "Is anything not normal in the image?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2135", "dataset": "vqa_rad", "question": "Is the heart enlarged?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2137", "dataset": "vqa_rad", "question": "Is cardiomegaly present?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2144", "dataset": "vqa_rad", "question": "Are gallstones identifiable?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2158", "dataset": "vqa_rad", "question": "Is air present in the bowels?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2160", "dataset": "vqa_rad", "question": "Is there bowel gas?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2203", "dataset": "vqa_rad", "question": "Is there evidence of a pneumoperitoneum?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2205", "dataset": "vqa_rad", "question": "Is there free air underneath the diaphragm?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2254", "dataset": "vqa_rad", "question": "Are the borders of the mass well-defined ?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2256", "dataset": "vqa_rad", "question": "Are the borders of the mass well-defined and is the interior of the mass homogenous?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2257", "dataset": "vqa_rad", "question": "is the interior of the mass homogenous?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2259", "dataset": "vqa_rad", "question": "Is the mass well circumscribed?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2261", "dataset": "vqa_rad", "question": "Is the mass homogenous?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2263", "dataset": "vqa_rad", "question": "Is the mass well circumscribed and homogenous?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2311", "dataset": "vqa_rad", "question": "Are liver findings normal?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2313", "dataset": "vqa_rad", "question": "Does the liver look normal?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2318", "dataset": "vqa_rad", "question": "Is there air outside the bowel walls?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2320", "dataset": "vqa_rad", "question": "Is pneumoperitoneum evident?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2333", "dataset": "vqa_rad", "question": "Is the air under the diaphragm pathologic?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2335", "dataset": "vqa_rad", "question": "Is there free air under the diaphragm?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2349", "dataset": "vqa_rad", "question": "Is there biliary duct dilation?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2369", "dataset": "vqa_rad", "question": "Is this a normal liver?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2371", "dataset": "vqa_rad", "question": "Is there contrast used?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2372", "dataset": "vqa_rad", "question": "Is there contrast in the patient's arteries and veins?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2377", "dataset": "vqa_rad", "question": "Is the lesion hyperdense?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2381", "dataset": "vqa_rad", "question": "Is the air under the diaphragm pathologic?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2383", "dataset": "vqa_rad", "question": "Is there free air under the diaphragm?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2406", "dataset": "vqa_rad", "question": "Is the aorta size abnormal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2408", "dataset": "vqa_rad", "question": "Is the aorta dilated?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2420", "dataset": "vqa_rad", "question": "Is there contrast in the patient's small bowel?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2428", "dataset": "vqa_rad", "question": "What do the two small hyperintensities indicate?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2430", "dataset": "vqa_rad", "question": "Is the abdominal aorta within normal size limits?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2448", "dataset": "vqa_rad", "question": "Can the patient's encephalon be seen in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2452", "dataset": "vqa_rad", "question": "Are the clavicles fractured?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2465", "dataset": "vqa_rad", "question": "Is pneumo intestinalis present?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2475", "dataset": "vqa_rad", "question": "Is this image abnormal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2479", "dataset": "vqa_rad", "question": "Were both sides affected?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2509", "dataset": "vqa_rad", "question": "Is there hydronephrosis in the patient's kidneys?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2515", "dataset": "vqa_rad", "question": "Are the kidney present?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "2520", "dataset": "vqa_rad", "question": "Is there an air-fluid level?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2524", "dataset": "vqa_rad", "question": "Is there a chest tube placed?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2538", "dataset": "vqa_rad", "question": "Is there evidence of pneumoperitoneum?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2545", "dataset": "vqa_rad", "question": "Is this a contrast-enhanced CT?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2546", "dataset": "vqa_rad", "question": "Are nodules present in both lungs?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2554", "dataset": "vqa_rad", "question": "Are the structures in the pancreas cystic or solid?", "gt_answer": "Cystic", "answer_type": "CLOSED", "answer": "Cystic"}
+{"qid": "2563", "dataset": "vqa_rad", "question": "Is there an air-fluid level?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2568", "dataset": "vqa_rad", "question": "Is there free air in the abdomen?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2586", "dataset": "vqa_rad", "question": "Are there EKG leads on this patient?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2592", "dataset": "vqa_rad", "question": "Is this a normal image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2594", "dataset": "vqa_rad", "question": "Are the nodules well circumscribed?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2596", "dataset": "vqa_rad", "question": "Is this a normal image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2598", "dataset": "vqa_rad", "question": "Is the appendix enlarged?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2607", "dataset": "vqa_rad", "question": "Is there air present under the diaphragm?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2611", "dataset": "vqa_rad", "question": "Is this image normal or abnormal?", "gt_answer": "Abnormal", "answer_type": "CLOSED", "answer": "Normal"}
+{"qid": "2632", "dataset": "vqa_rad", "question": "Is there a shift of midline structures?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2642", "dataset": "vqa_rad", "question": "Is there fat stranding?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2652", "dataset": "vqa_rad", "question": "Is the left kidney abnormal?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2660", "dataset": "vqa_rad", "question": "Is there any adenopathy?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2682", "dataset": "vqa_rad", "question": "Are the bronchial airways enlarged?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2702", "dataset": "vqa_rad", "question": "Is this a normal image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2710", "dataset": "vqa_rad", "question": "Is there cortical atrophy?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2714", "dataset": "vqa_rad", "question": "Are the hepatic lesions ring enhancing?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2721", "dataset": "vqa_rad", "question": "Are the costophrenic angles preserved?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2724", "dataset": "vqa_rad", "question": "Is the right diaphragm visualized?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2726", "dataset": "vqa_rad", "question": "Is the abdominal aorta enlarged?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2731", "dataset": "vqa_rad", "question": "Is there hilar lymphadenopathy?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2735", "dataset": "vqa_rad", "question": "Is the gastric bubble shown on the left or right side of the patient?", "gt_answer": "Right side", "answer_type": "CLOSED", "answer": "Right"}
+{"qid": "2745", "dataset": "vqa_rad", "question": "Is there evidence of rib fracture?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2770", "dataset": "vqa_rad", "question": "Are pleural opacities located on the left, right, or both sides of the lung?", "gt_answer": "Both", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2771", "dataset": "vqa_rad", "question": "Are the pleural opacities bilateral or unilateral?", "gt_answer": "Bilateral", "answer_type": "CLOSED", "answer": "Bilateral"}
+{"qid": "2788", "dataset": "vqa_rad", "question": "Is the appendix non-enlarged?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2790", "dataset": "vqa_rad", "question": "Is the appendix normal in size?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2817", "dataset": "vqa_rad", "question": "Is this patient in a supine position?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2818", "dataset": "vqa_rad", "question": "Is the patient lying supine?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2834", "dataset": "vqa_rad", "question": "Is this an axial view of the brain?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "yes"}
+{"qid": "2837", "dataset": "vqa_rad", "question": "Does the liver contain at least one hypodensity?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2839", "dataset": "vqa_rad", "question": "Is there a hypodensity located in the liver?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2845", "dataset": "vqa_rad", "question": "Was this image taken by x-ray?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2902", "dataset": "vqa_rad", "question": "Is this an axial or saggital view of the brain?", "gt_answer": "Axial", "answer_type": "CLOSED", "answer": "Axial"}
+{"qid": "2904", "dataset": "vqa_rad", "question": "Did this patient receive IV contrast?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2905", "dataset": "vqa_rad", "question": "Was this patient given IV contrast?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2938", "dataset": "vqa_rad", "question": "Is this a T1 weighted, T2 weighted, or FLAIR image?", "gt_answer": "FLAIR", "answer_type": "CLOSED", "answer": "FLAIR"}
+{"qid": "2949", "dataset": "vqa_rad", "question": "Are the lungs hyperinflated?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2951", "dataset": "vqa_rad", "question": "Is there hypoinflation or hyperinflation of the lung", "gt_answer": "Hyperinflation", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2952", "dataset": "vqa_rad", "question": "Does the left hemidiaphragm appear flat?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "2954", "dataset": "vqa_rad", "question": "Is there flattening of the left hemidiaphragm?", "gt_answer": "Yes", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "2957", "dataset": "vqa_rad", "question": "Are the small bubbles of air seen normal or abnormal?", "gt_answer": "abnormal", "answer_type": "CLOSED", "answer": "Normal"}
+{"qid": "2958", "dataset": "vqa_rad", "question": "The small bubbles of air seen in the lumen are normal or abnormal?", "gt_answer": "abnormal", "answer_type": "CLOSED", "answer": "Normal"}
+{"qid": "3001", "dataset": "vqa_rad", "question": "Are the sulci abnormal?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3003", "dataset": "vqa_rad", "question": "Do the sulci look abnormal in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3026", "dataset": "vqa_rad", "question": "Is this a CT or an MRI?", "gt_answer": "MRI", "answer_type": "CLOSED", "answer": "MRI"}
+{"qid": "3027", "dataset": "vqa_rad", "question": "Was a CT or MRI used to take the above image?", "gt_answer": "MRI", "answer_type": "CLOSED", "answer": "MRI"}
+{"qid": "3055", "dataset": "vqa_rad", "question": "Are the ventricles an abnormal size?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3057", "dataset": "vqa_rad", "question": "Is the size of the ventricles abnormal?", "gt_answer": "no", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3059", "dataset": "vqa_rad", "question": "Is there any tracheal deviation present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3061", "dataset": "vqa_rad", "question": "Is the trachea deviated in this image?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3132", "dataset": "vqa_rad", "question": "Is the GI tract is highlighted by contrast?", "gt_answer": "yes", "answer_type": "CLOSED", "answer": "Yes"}
+{"qid": "3136", "dataset": "vqa_rad", "question": "Do you see cardiomegaly?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "No"}
+{"qid": "3138", "dataset": "vqa_rad", "question": "Is there cardiomegaly present?", "gt_answer": "No", "answer_type": "CLOSED", "answer": "Yes"}

@@ -1,0 +1,451 @@
+{"question_id": "11", "image": "synpic42202.jpg", "question": "Is there evidence of an aortic aneurysm?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "13", "image": "synpic29265.jpg", "question": "Is there airspace consolidation on the left side?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "14", "image": "synpic54610.jpg", "question": "Is this an axial plane?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "20", "image": "synpic29265.jpg", "question": "How is the patient oriented?", "answer": "PA", "gt_answer": "Posterior-Anterior", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "22", "image": "synpic54610.jpg", "question": "Is there vascular pathology in this image?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "24", "image": "synpic42202.jpg", "question": "Is there cardiomyopathy?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "32", "image": "synpic21776.jpg", "question": "Are >12 ribs present in the image?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "34", "image": "synpic21776.jpg", "question": "does this represent adequate inspiratory effort?", "answer": "yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "36", "image": "synpic25821.jpg", "question": "Is there a rib fracture?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "38", "image": "synpic25821.jpg", "question": "Is there evidence of any fractures of the ribs?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "40", "image": "synpic25821.jpg", "question": "Is there any intraparenchymal abnormalities in the lung fields?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "42", "image": "synpic25821.jpg", "question": "Is there evidence of any abnormalities of the lung parenchyma?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "46", "image": "synpic34515.jpg", "question": "Is there evidence of small bowel obstruction on this image?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "47", "image": "synpic34515.jpg", "question": "Is there small bowel thickening present?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "49", "image": "synpic40272.jpg", "question": "was the patient positioned appropriately \twithout tilting?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "86", "image": "synpic25534.jpg", "question": "is the small bowel appropriately identified with GI contrast?", "answer": "yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "87", "image": "synpic25534.jpg", "question": "Is there a small bowel obstruction?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "121", "image": "synpic39086.jpg", "question": "Are there hyper attenuating material along the aortic walls?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "123", "image": "synpic39086.jpg", "question": "are there calcifications present on the abdominal aorta?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "158", "image": "synpic30324.jpg", "question": "Does this patient have evidence of pneumoperitoneum?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "160", "image": "synpic30324.jpg", "question": "Is there evidence of air in the peritoneal cavity?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "162", "image": "synpic16174.jpg", "question": "Is the cardiac silhouette less than half the diameter of the diaphragm?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "164", "image": "synpic16174.jpg", "question": "Is the cardiac silhouette within normal size limits?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "178", "image": "synpic21776.jpg", "question": "Is there narrowing of the cardiac contour?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "180", "image": "synpic21776.jpg", "question": "is the cardiac silhouette small/stretched", "answer": "yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "186", "image": "synpic40272.jpg", "question": "is there evidence of pulmonary edema?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "188", "image": "synpic40272.jpg", "question": "Is there enlargement of the pulmonary vasculature?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "198", "image": "synpic52767.jpg", "question": "Is the cardiac contour normal?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "200", "image": "synpic52767.jpg", "question": "Is the cardiac silhouette less than half the lateral diameter of the chest wall?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "222", "image": "synpic33422.jpg", "question": "Is there a left apical pneumothorax?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "224", "image": "synpic33422.jpg", "question": "Is the outline of visceral pleura visible in the upper left lung field?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "239", "image": "synpic25534.jpg", "question": "is there slight dilation of the right renal pelvis?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "241", "image": "synpic25534.jpg", "question": "Is there enlargement of the right renal pelvis?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "269", "image": "synpic33422.jpg", "question": "Has the midline of the mediastinum shifted?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "271", "image": "synpic33422.jpg", "question": "Is there a mediastinal shift?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "275", "image": "synpic40272.jpg", "question": "Is the left lung field more radioopaque than the right side?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "277", "image": "synpic40272.jpg", "question": "Is the left lung field more white?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "298", "image": "synpic33889.jpg", "question": "Is the liver normal?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "300", "image": "synpic33889.jpg", "question": "Is this a typical liver?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "302", "image": "synpic18319.jpg", "question": "Describe the lung abnormalities?", "answer": "nodular and reticulated", "gt_answer": "Pulmonary nodules", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "304", "image": "synpic18319.jpg", "question": "What abnormalities are seen within the lungs?", "answer": "nodules", "gt_answer": "Pulmonary nodules", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "306", "image": "synpic32933.jpg", "question": "What is under the right hemidiaphragm?", "answer": "Stomach bubble", "gt_answer": "Free air", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "308", "image": "synpic32933.jpg", "question": "What is the abnormality by the right hemidiaphragm?", "answer": "Free air under the right hemidiaphragm", "gt_answer": "Free air", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "310", "image": "synpic31400.jpg", "question": "Is this in the posterior anterior plane?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "319", "image": "synpic40464.jpg", "question": "How would you describe the spleen abnormality", "answer": "shrunken and nodular", "gt_answer": "hypodense lesion", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "321", "image": "synpic40464.jpg", "question": "What is abnormal about the spleen?", "answer": "It is enlarged", "gt_answer": "hypodense lesion", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "335", "image": "synpic29219.jpg", "question": "Is the image of the gastrointestinal system?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "393", "image": "synpic49914.jpg", "question": "Which plane is this image taken?", "answer": "PA", "gt_answer": "PA", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "401", "image": "synpic40464.jpg", "question": "Are there multiple or just 1 metastatic focus?", "answer": "Multiple", "gt_answer": "one", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "402", "image": "synpic40464.jpg", "question": "How many lesions are in the spleen?", "answer": "1", "gt_answer": "one", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "413", "image": "synpic40314.jpg", "question": "What is abnormal about the pancreas?", "answer": "fatty infiltration", "gt_answer": "Enlarged", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "414", "image": "synpic40314.jpg", "question": "Why is the pancreas abnormal?", "answer": "fatty infiltration", "gt_answer": "Enlarged", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "415", "image": "synpic31400.jpg", "question": "What abnormalities are in the lung apices?", "answer": "Nodular opacities", "gt_answer": "Nodular opacities", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "417", "image": "synpic31400.jpg", "question": "What is seen in the lung apices?", "answer": "Nodular opacities", "gt_answer": "Nodular opacities", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "423", "image": "synpic49914.jpg", "question": "Are the lungs normal?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "425", "image": "synpic49914.jpg", "question": "Is the image study normal?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "427", "image": "synpic57368.jpg", "question": "How would you describe the abnormalities", "answer": "Diffuse", "gt_answer": "Ring-enhancing lesions", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "429", "image": "synpic57368.jpg", "question": "Are the lesions ring-enhancing?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "431", "image": "synpic56799.jpg", "question": "What lobe is the lesion located in?", "answer": "Right parietal", "gt_answer": "right temporal lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "433", "image": "synpic56799.jpg", "question": "Where is the abnormality located?", "answer": "Right", "gt_answer": "right temporal lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "458", "image": "synpic21044.jpg", "question": "How would you describe the aortopulmonary window?", "answer": "Blunted angle", "gt_answer": "middle mogul", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "460", "image": "synpic21044.jpg", "question": "What characteristic finding do you see in the aortopulmonary window?", "answer": "middle mogul", "gt_answer": "middle mogul", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "462", "image": "synpic21044.jpg", "question": "Which sign do you see in the aortopulmonary window in this image?", "answer": "Nuclear shadow", "gt_answer": "middle mogul", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "470", "image": "synpic49914.jpg", "question": "Where is the diffuse pleural thickening?", "answer": "Right side", "gt_answer": "Right lung", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "472", "image": "synpic49914.jpg", "question": "Which lung is abnormal?", "answer": "Right", "gt_answer": "Right lung", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "475", "image": "synpic28695.jpg", "question": "Is the mass calcified?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "485", "image": "synpic29219.jpg", "question": "Does this look like a healthy liver?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "487", "image": "synpic29219.jpg", "question": "Is the liver normal?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "493", "image": "synpic32933.jpg", "question": "Is this a normal x ray?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "495", "image": "synpic32933.jpg", "question": "Is the right hemidiaphragm normal?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "503", "image": "synpic31400.jpg", "question": "What kind of image is this?", "answer": "Chest x-ray", "gt_answer": "x-ray", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "513", "image": "synpic20260.jpg", "question": "Is this in a coronal plane?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "522", "image": "synpic40314.jpg", "question": "Is the surrounding phlegmon normal?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "524", "image": "synpic40314.jpg", "question": "Is the fat surrounding the pancreas normal?", "answer": "Yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "531", "image": "synpic39532.jpg", "question": "Are lung markings present in the entire thoracic cavity?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "532", "image": "synpic39532.jpg", "question": "Is there a pneumothorax present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "557", "image": "synpic57520.jpg", "question": "Is there more than one organ system present in the image?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "571", "image": "synpic27985.jpg", "question": "How many instances of intussusception are in the image?", "answer": "1", "gt_answer": "One", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "573", "image": "synpic27985.jpg", "question": "Is there more than one intussusception present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "595", "image": "synpic34449.jpg", "question": "Which side is more clearly visualized?", "answer": "Left", "gt_answer": "Left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "596", "image": "synpic34449.jpg", "question": "Which lung is clearer?", "answer": "Right", "gt_answer": "Left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "598", "image": "synpic17664.jpg", "question": "Is the diaphragm clearly visualized on both sides of the thorax?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "600", "image": "synpic17664.jpg", "question": "Is the diaphragm obscured?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "606", "image": "synpic24390.jpg", "question": "Is the heart wider than more than half the width of the thorax?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "608", "image": "synpic24390.jpg", "question": "How wide is the heart compared to the thorax?", "answer": "Less than half", "gt_answer": "It is less than half the width of the thorax", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "610", "image": "synpic23803.jpg", "question": "Is there evidence of subdiaphragmatic free air on the left?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "612", "image": "synpic23803.jpg", "question": "Is the free air under the left hemidiaphragm pathologic?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "629", "image": "synpic24220.jpg", "question": "Is the gallbladder present?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "630", "image": "synpic24220.jpg", "question": "What is the dense mass visualized in the liver?", "answer": "Gallstones", "gt_answer": "Blood vessel", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "631", "image": "synpic19782.jpg", "question": "Where is free air trapped subcutaneously in this image?", "answer": "Right clavicle", "gt_answer": "Above the clavicles bilaterally", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "633", "image": "synpic19782.jpg", "question": "Is there free air in the supraclavicular fossae?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "648", "image": "synpic41050.jpg", "question": "Where is the ascending colon?", "answer": "Right", "gt_answer": "Posterior to the appendix", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "650", "image": "synpic41050.jpg", "question": "What structure lies directly posterior to the appendix in this image?", "answer": "Sigmoid colon", "gt_answer": "Psoas muscle", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "663", "image": "synpic45557.jpg", "question": "Are the borders of the heart clearly visualized?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "709", "image": "synpic34449.jpg", "question": "Where is the subcutaneous air collection?", "answer": "Right clavicle", "gt_answer": "On the right shoulder.", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "711", "image": "synpic34449.jpg", "question": "Is there subcutaneous air present in the right neck?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "713", "image": "synpic21604.jpg", "question": "Is this image taken above the diaphragm?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "718", "image": "synpic13385.jpg", "question": "What is in the left apex?", "answer": "Calcification", "gt_answer": "A bullous lesion", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "720", "image": "synpic13385.jpg", "question": "Is a pneumothorax present in the left apex?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "722", "image": "synpic31955.jpg", "question": "Where is the lesion located?", "answer": "Right lung", "gt_answer": "Anterior mediastinum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "724", "image": "synpic31955.jpg", "question": "Which side of the heart border is obscured?", "answer": "Left", "gt_answer": "Right", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "726", "image": "synpic24220.jpg", "question": "Where are the kidney?", "answer": "Not shown", "gt_answer": "Not seen here", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "728", "image": "synpic24220.jpg", "question": "Are the kidneys present in this image?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "733", "image": "synpic35914.jpg", "question": "Is the colon more prominent on the patient's right or left side?", "answer": "Right", "gt_answer": "Left", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "734", "image": "synpic35914.jpg", "question": "Where is the colon most prominent from this view?", "answer": "Left side", "gt_answer": "Left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "735", "image": "synpic45557.jpg", "question": "Is the heart size in this image smaller or larger than if the image was taken AP?", "answer": "Smaller", "gt_answer": "Smaller", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "750", "image": "synpic24319.jpg", "question": "Is the liver visible in the image?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "751", "image": "synpic53978.jpg", "question": "Is this an axial image?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "754", "image": "synpic53978.jpg", "question": "What structures are visible in this image?", "answer": "Pons and cerebellum", "gt_answer": "Skull \tcartilage and medulla", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "756", "image": "synpic19118.jpg", "question": "What is this lucency amid densities in the right lung?", "answer": "Right sided aortic arch", "gt_answer": "The right bronchus", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "759", "image": "synpic54795.jpg", "question": "Are the temporal bones fractured?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "763", "image": "synpic24538.jpg", "question": "Is there consolidation in the lungs?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "773", "image": "synpic52951.jpg", "question": "What type of image is this?", "answer": "Chest x-ray", "gt_answer": "Plain film x-ray", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "780", "image": "synpic50949.jpg", "question": "What are these opacities anterior to the right kidney?", "answer": "contrast", "gt_answer": "The small intestines", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "787", "image": "synpic47737.jpg", "question": "Are the brain gyri atrophied?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "790", "image": "synpic39240.jpg", "question": "Is the anatomy of the brain gyri affected?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "795", "image": "synpic21410.jpg", "question": "What is the medium density close to the anterior abdominal wall?", "answer": "fat", "gt_answer": "The diaphragm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "797", "image": "synpic52951.jpg", "question": "Is this an AP image?", "answer": "yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "809", "image": "synpic39240.jpg", "question": "What is the plane of this image?", "answer": "axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "811", "image": "synpic60096.jpg", "question": "Is this a CT image?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "813", "image": "synpic50949.jpg", "question": "What type of image is this?", "answer": "CT", "gt_answer": "CT with contrast", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "814", "image": "synpic47356.jpg", "question": "Is there leakage of blood?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "821", "image": "synpic41788.jpg", "question": "Is there herniation?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "830", "image": "synpic42307.jpg", "question": "What bright white structures form an X?", "answer": "Basal ganglia", "gt_answer": "lateral ventricles", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "832", "image": "synpic42307.jpg", "question": "What are the bright white structures, almost forming an X\"?\"", "answer": "Basal ganglia", "gt_answer": "lateral ventricles", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "840", "image": "synpic43648.jpg", "question": "Can you see the esophagus in this image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "842", "image": "synpic43648.jpg", "question": "Is the esophagus visible?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "844", "image": "synpic40096.jpg", "question": "Is this supratentorial or infratentorial?", "answer": "Supratentorial", "gt_answer": "supratentorial", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "874", "image": "synpic16810.jpg", "question": "Is this modality safe for pregnant women?", "answer": "yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "900", "image": "synpic40096.jpg", "question": "Can fluids be highlighted with this modality?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "906", "image": "synpic30215.jpg", "question": "Are the kidneys normal?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "908", "image": "synpic30215.jpg", "question": "Do the kidneys appear to be normal?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "910", "image": "synpic57935.jpg", "question": "Are the lateral ventricles visible?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "912", "image": "synpic57935.jpg", "question": "Can the lateral ventricles be seen?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "918", "image": "synpic47196.jpg", "question": "What hypoattenuated tissue is between the abdominal wall and skin?", "answer": "Fat", "gt_answer": "fat", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "920", "image": "synpic47196.jpg", "question": "What is the dark structure underneath the skin?", "answer": "Fat", "gt_answer": "fat", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "925", "image": "synpic38630.jpg", "question": "Does this mass likely represent a neoplastic process?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "926", "image": "synpic38630.jpg", "question": "IS this a neoplastic process?", "answer": "yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "946", "image": "synpic32136.jpg", "question": "Is the vertebrae fractured?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "948", "image": "synpic32136.jpg", "question": "Is there a verterbral fracture?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "950", "image": "synpic25758.jpg", "question": "Can you evaluate a mediastinum in the shown image?", "answer": "no", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "951", "image": "synpic25758.jpg", "question": "Is the mediastinum visualized?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "977", "image": "synpic22037.jpg", "question": "Where is the tip of the line?", "answer": "Right atrium", "gt_answer": "mid left subclavian vein", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "978", "image": "synpic22037.jpg", "question": "Where is the tip of the Port-a-Cath catheter located?", "answer": "Right superior cavoatrial junction", "gt_answer": "mid left subclavian vein", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "979", "image": "synpic32962.jpg", "question": "Do you see hylar lymphadenopathy in this image?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "981", "image": "synpic32962.jpg", "question": "is there hylar lymphadenopathy?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "983", "image": "synpic32962.jpg", "question": "Is there a widened mediastinum?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "985", "image": "synpic32962.jpg", "question": "Is the mediastinum wider than normal?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "989", "image": "synpic18651.jpg", "question": "is the heart enlarged?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "991", "image": "synpic18651.jpg", "question": "Is there cardiomegaly?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1007", "image": "synpic46539.jpg", "question": "Is there fluid in the lung?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1009", "image": "synpic46539.jpg", "question": "Is this a pleural effusion", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1011", "image": "synpic39301.jpg", "question": "Is mass effect present?", "answer": "Yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1013", "image": "synpic39301.jpg", "question": "Is there mass effect?", "answer": "Yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1035", "image": "synpic51383.jpg", "question": "How was this image taken", "answer": "With contrast", "gt_answer": "T2-MRI", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1046", "image": "synpic31259.jpg", "question": "is there a mass", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1048", "image": "synpic31259.jpg", "question": "Is a mass present in this xray?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1050", "image": "synpic18651.jpg", "question": "Describe the pathology", "answer": "cardiomegaly with pulmonary edema", "gt_answer": "cardiomegaly with pulmonary edema", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1052", "image": "synpic18651.jpg", "question": "what is the pathology?", "answer": "cardiomegaly", "gt_answer": "cardiomegaly with pulmonary edema", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1078", "image": "synpic32962.jpg", "question": "What organ system is the pathology?", "answer": "Respiratory", "gt_answer": "pulmonary/lymphatic", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1080", "image": "synpic56388.jpg", "question": "is there brain edema", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1082", "image": "synpic56388.jpg", "question": "Is the brain swollen?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1108", "image": "synpic51872.jpg", "question": "what is the location of the cavitary lesion", "answer": "right upper lobe", "gt_answer": "Right upper lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1110", "image": "synpic51872.jpg", "question": "Where is the cavitary lesion located?", "answer": "Right upper lobe", "gt_answer": "Right upper lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1116", "image": "synpic46976.jpg", "question": "are there increased vascular markings", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1118", "image": "synpic46976.jpg", "question": "Are the vascular markings increased?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1132", "image": "synpic55464.jpg", "question": "What plane is this film", "answer": "PA", "gt_answer": "coronal", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1175", "image": "synpic21700.jpg", "question": "what is the location of the mass?", "answer": "right kidney", "gt_answer": "head of the pancreas", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1177", "image": "synpic21700.jpg", "question": "Where is the mass located?", "answer": "right kidney", "gt_answer": "head of the pancreas", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1185", "image": "synpic21028.jpg", "question": "The mass is found in which part of the pancreas?", "answer": "Head", "gt_answer": "The pancreatic head", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1187", "image": "synpic38858.jpg", "question": "What type of MRI sequence is displayed in this image?", "answer": "T2 weighted", "gt_answer": "T2 weighted MRI", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1192", "image": "synpic48122.jpg", "question": "From what structure is the large hypodense mass emanating from?", "answer": "The left kidney", "gt_answer": "The base of the cecum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1205", "image": "synpic55286.jpg", "question": "What lobe of the brain is the lesion located in?", "answer": "Right parietal", "gt_answer": "Right frontal lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1209", "image": "synpic20208.jpg", "question": "Is this an MRI?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1210", "image": "synpic28355.jpg", "question": "Does this patient have a pneumothorax?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1236", "image": "synpic20208.jpg", "question": "In what plane was this image taken?", "answer": "axial", "gt_answer": "Axial plane", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1238", "image": "synpic51282.jpg", "question": "Is this an MRI or a CT scan?", "answer": "MRI", "gt_answer": "MRI", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1259", "image": "synpic38858.jpg", "question": "Can the optic nerve be visualized in this MRI image?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1264", "image": "synpic16520.jpg", "question": "In which two ventricles can calcifications be seen on this CT scan?", "answer": "Lateral and third ventricles", "gt_answer": "The 3rd ventricle and the lateral ventricles", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1265", "image": "synpic53635.jpg", "question": "What part of the body is being imaged here?", "answer": "abdomen", "gt_answer": "abdomen", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1266", "image": "synpic16170.jpg", "question": "Does this patient have pneumomediastinum?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1267", "image": "synpic55286.jpg", "question": "What abnormality is seen on the left side of the frontal lobe?", "answer": "Ring enhancing lesion", "gt_answer": "Regression of left frontal mass", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1268", "image": "synpic35155.jpg", "question": "Is this a coronal view?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1273", "image": "synpic19853.jpg", "question": "Are these normal kidney findings?", "answer": "yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1280", "image": "synpic26248.jpg", "question": "Diaphragm is elevated on which side?", "answer": "right", "gt_answer": "Right", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1282", "image": "synpic26248.jpg", "question": "Which side of the diaphragm is elevated?", "answer": "Right", "gt_answer": "Right", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1284", "image": "synpic41119.jpg", "question": "Where does the L renal vein connect to", "answer": "IVC", "gt_answer": "IVC", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1286", "image": "synpic41119.jpg", "question": "Where does the L renal vein drain into?", "answer": "IVC", "gt_answer": "IVC", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1307", "image": "synpic53033.jpg", "question": "Does the lesion appear to be wedge-shaped?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1309", "image": "synpic53033.jpg", "question": "Is the lesion wedge-shaped?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1311", "image": "synpic53033.jpg", "question": "Is the lesion on the left or right side of the brain?", "answer": "Right", "gt_answer": "Left", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1312", "image": "synpic53033.jpg", "question": "What side of the brain is a lesion on?", "answer": "Right", "gt_answer": "Left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1330", "image": "synpic35191.jpg", "question": "What plane is this?", "answer": "Axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1348", "image": "synpic40520.jpg", "question": "Where is there evidence of a pleural effusion?", "answer": "Right side", "gt_answer": "Right side", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1350", "image": "synpic40520.jpg", "question": "Where is the pleural effusion located?", "answer": "Right side", "gt_answer": "Right side", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1375", "image": "synpic53033.jpg", "question": "Is there an acute infarction?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1377", "image": "synpic53033.jpg", "question": "Is this consistent with an acute infarction?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1379", "image": "synpic19853.jpg", "question": "Is this a CT?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1384", "image": "synpic54802.jpg", "question": "Where are the acute infarcts?", "answer": "Right PCA and left A1-A2", "gt_answer": "R frontal lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1386", "image": "synpic54802.jpg", "question": "Where do you see acute infarcts?", "answer": "Right occipital lobe", "gt_answer": "R frontal lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1393", "image": "synpic40520.jpg", "question": "Is the trachea located normally?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1395", "image": "synpic40520.jpg", "question": "Is the trachea midline?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1409", "image": "synpic59131.jpg", "question": "Is this the axial plane?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1419", "image": "synpic19853.jpg", "question": "How would you measure the length of the kidneys?", "answer": "From cortex to cortex", "gt_answer": "coronal plane?", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1456", "image": "synpic23631.jpg", "question": "Is this a CT of the abdomen?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1461", "image": "synpic60254.jpg", "question": "What type of imaging modality is used to acquire the above image?", "answer": "MRI", "gt_answer": "MRI - T2 weighted", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1466", "image": "synpic46062.jpg", "question": "The image is taken in what plane?", "answer": "axial", "gt_answer": "axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1467", "image": "synpic46062.jpg", "question": "What plane is the above image acquired in?", "answer": "Axial", "gt_answer": "axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1476", "image": "synpic32970.jpg", "question": "What is the location of the lesion?", "answer": "Right lung", "gt_answer": "right lower lateral lung field", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1478", "image": "synpic32970.jpg", "question": "Where is the lesion located?", "answer": "Right lung", "gt_answer": "right lower lateral lung field", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1480", "image": "synpic17738.jpg", "question": "How large is the mass in the right upper quadrant?", "answer": "3 cm", "gt_answer": "3.4 cm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1482", "image": "synpic17738.jpg", "question": "Size of the mass in the right upper quadrant?", "answer": "3 cm", "gt_answer": "3.4 cm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1492", "image": "synpic42805.jpg", "question": "Is the patient a female or male?", "answer": "Male", "gt_answer": "Female", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1493", "image": "synpic42805.jpg", "question": "What is the biological sex of the patient?", "answer": "Male", "gt_answer": "Female", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1500", "image": "synpic31256.jpg", "question": "Is the heart enlarged?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1502", "image": "synpic31256.jpg", "question": "Is the heart abnormally large?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1506", "image": "synpic31394.jpg", "question": "Is this image showing the chest?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1507", "image": "synpic57317.jpg", "question": "What organ system is being imaged?", "answer": "Brain", "gt_answer": "Brain", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1512", "image": "synpic51426.jpg", "question": "The hemorrhage is adjacent to what structures?", "answer": "Pons and left occipital lobe", "gt_answer": "Left thalamus and basal ganglia", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1514", "image": "synpic51426.jpg", "question": "What structures are located near the hemorrhage shown?", "answer": "Pons and left occipital lobe", "gt_answer": "Left thalamus and basal ganglia", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1529", "image": "synpic60254.jpg", "question": "What major artery of the brain may be affected by the lesion seen in the above image?", "answer": "Basilar artery", "gt_answer": "Basilar artery", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1531", "image": "synpic60254.jpg", "question": "Which major artery of the brain is affected by this lesion?", "answer": "Basilar artery", "gt_answer": "Basilar artery", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1540", "image": "synpic27576.jpg", "question": "Evidence of hemorrhage in the kidneys?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1542", "image": "synpic27576.jpg", "question": "Is there any hemorrhage seen within the kidneys?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1548", "image": "synpic51426.jpg", "question": "Is this a T1 weighted MRI?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1549", "image": "synpic59536.jpg", "question": "Where are the brain lesions located?", "answer": "Bilateral frontal lobes", "gt_answer": "Right hemisphere", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1551", "image": "synpic59536.jpg", "question": "Which hemisphere of the brain are the lesions located in?", "answer": "Bilateral", "gt_answer": "Right hemisphere", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1578", "image": "synpic53287.jpg", "question": "In which brain area is the lesion located?", "answer": "Pineal gland", "gt_answer": "Right cerebellopontine angle", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1580", "image": "synpic53287.jpg", "question": "Where is the lesion located?", "answer": "Right cerebellum", "gt_answer": "Right cerebellopontine angle", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1602", "image": "synpic30273.jpg", "question": "The tissue within the hyperattenuating ovoid mass adjacent to the ascending colon is similar in density to what tissue normally found?", "answer": "fat", "gt_answer": "Adipose tissue", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1603", "image": "synpic30273.jpg", "question": "The tissue in the hyperattenuating ovoid mass on the patient's right is similar density wise to what tissue that is normally found?", "answer": "fat", "gt_answer": "Adipose tissue", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1614", "image": "synpic60254.jpg", "question": "The lesion seen in the image above is isointense to what object that is normally found in the brain?", "answer": "CSF", "gt_answer": "CSF", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1615", "image": "synpic60254.jpg", "question": "The lesion is isointense to what object normally found in the brain?", "answer": "Cerebrospinal fluid", "gt_answer": "CSF", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1616", "image": "synpic17738.jpg", "question": "Is the heart enlarged?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1618", "image": "synpic17738.jpg", "question": "Is the heart abnormally large?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1622", "image": "synpic57317.jpg", "question": "The condition in which a patient has enlarged ventricles as seen in this image?", "answer": "hydrocephalus", "gt_answer": "Hydrocephalus", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1624", "image": "synpic57317.jpg", "question": "What is the condition in which the ventricles are enlarged as seen in this image?", "answer": "hydrocephalus", "gt_answer": "Hydrocephalus", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1626", "image": "synpic60254.jpg", "question": "What organ system is visualized in the above image?", "answer": "CNS", "gt_answer": "Brain", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1627", "image": "synpic52828.jpg", "question": "How was this image taken?", "answer": "With contrast", "gt_answer": "CT", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1628", "image": "synpic52828.jpg", "question": "What imaging modality is used?", "answer": "CT", "gt_answer": "CT", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1630", "image": "synpic17738.jpg", "question": "In which lobe do you see an abnormal mass in the above images?", "answer": "Right upper lobe", "gt_answer": "Right upper lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1632", "image": "synpic17738.jpg", "question": "Where is the abnormal mass located with respect to the lungs?", "answer": "Right lung", "gt_answer": "Right upper lobe", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1651", "image": "synpic17738.jpg", "question": "What imaging modality was used to take this image?", "answer": "Xray - plain film", "gt_answer": "Xray", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1652", "image": "synpic23631.jpg", "question": "Where is the abnormality?", "answer": "Right temporal lobe", "gt_answer": "Right posteroinferior cerebellum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1654", "image": "synpic23631.jpg", "question": "What abnormality is present?", "answer": "right hydatid cyst of the pineal gland", "gt_answer": "bleeding in the right posteroinferior cerebellum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1678", "image": "synpic22791.jpg", "question": "Is free air present in this image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1680", "image": "synpic22791.jpg", "question": "Is there free air in the abdomen?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1686", "image": "synpic38069.jpg", "question": "Are the ventricles enlarged?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1688", "image": "synpic38069.jpg", "question": "Is the size of the ventricle abnormal?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1690", "image": "synpic37275.jpg", "question": "How is the patient positioned for this scan?", "answer": "supine", "gt_answer": "Supine (see air-fluid level)", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1701", "image": "synpic22791.jpg", "question": "What is the hypodensity in the liver?", "answer": "Gallbladder", "gt_answer": "Gallbladder", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1703", "image": "synpic22791.jpg", "question": "Is there a hypodense mass in the liver", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1721", "image": "synpic16221.jpg", "question": "Is this patient male or female?", "answer": "Male", "gt_answer": "Female", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1722", "image": "synpic16221.jpg", "question": "What is the patient's gender?", "answer": "Male", "gt_answer": "Female", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1736", "image": "synpic45610.jpg", "question": "Is the trachea normal?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1738", "image": "synpic45610.jpg", "question": "Is the trachea midline?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1753", "image": "synpic33429.jpg", "question": "Is there a pneumothorax present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1755", "image": "synpic33429.jpg", "question": "Is there free air in the thorax?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1758", "image": "synpic33331.jpg", "question": "What is located immediately inferior to the right hemidiaphragm?", "answer": "Right kidney", "gt_answer": "The liver", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1768", "image": "synpic50958.jpg", "question": "Can a mass in the pancreatic head cause a liver injury?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1781", "image": "synpic37275.jpg", "question": "Does the liver show an enhancing mass or lesion?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1783", "image": "synpic37275.jpg", "question": "Is there an enhancing lesion in the liver?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1810", "image": "synpic20626.jpg", "question": "What are the black areas at the top of the image?", "answer": "Temporal bones", "gt_answer": "Maxillary sinuses", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1812", "image": "synpic20626.jpg", "question": "What does the least dense region represent", "answer": "fat", "gt_answer": "Maxillary sinuses", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1814", "image": "synpic50958.jpg", "question": "What is the orientation of the patient?", "answer": "Axial", "gt_answer": "Lying supine with their feet towards the screen", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1850", "image": "synpic37275.jpg", "question": "Is this a coronal section?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1851", "image": "synpic29771.jpg", "question": "Are there any skeletal joints in the CT?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1853", "image": "synpic29771.jpg", "question": "What skeletal joint is seen in this image?", "answer": "Sacroiliac", "gt_answer": "Sacroiliac joint", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1867", "image": "synpic33481.jpg", "question": "Can a patient with a metal implant get a CXR?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1872", "image": "synpic20375.jpg", "question": "Is the lesion on the left or right?", "answer": "Left", "gt_answer": "Right", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1874", "image": "synpic20375.jpg", "question": "What side is the lesion on?", "answer": "Right", "gt_answer": "Right", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1884", "image": "synpic47974.jpg", "question": "What are the hyperdensities on the periphery of the image?", "answer": "Ribs", "gt_answer": "Ribs", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1886", "image": "synpic47974.jpg", "question": "What are the hyperdense opacities located around the periphery?", "answer": "Ribs", "gt_answer": "Ribs", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1888", "image": "synpic56116.jpg", "question": "Are there skull fractures present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1890", "image": "synpic56116.jpg", "question": "Is the skull fractured?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1892", "image": "synpic34922.jpg", "question": "Is there sign of a skull fracture?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1894", "image": "synpic34922.jpg", "question": "Is the skull fractured?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1908", "image": "synpic17675.jpg", "question": "What is better identified on a PA CXR vs a lateral CXR?", "answer": "right-sided heart structures", "gt_answer": "Right vs left sided pathology", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1910", "image": "synpic33302.jpg", "question": "Does this image show a pneumothorax?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1912", "image": "synpic33302.jpg", "question": "Is there a pneumothorax present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1930", "image": "synpic45610.jpg", "question": "Are the hemidiaphragms flattened?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1932", "image": "synpic45610.jpg", "question": "Is the diaphragm flat on either side?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1943", "image": "synpic55583.jpg", "question": "Is there any abnormality in this image?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1945", "image": "synpic55583.jpg", "question": "Are there lesions in this image?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1951", "image": "synpic31217.jpg", "question": "Is this an MRI?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1968", "image": "synpic27646.jpg", "question": "Are there clearly defined cardiac borders in this image?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "1982", "image": "synpic55583.jpg", "question": "Which plane is this image in?", "answer": "Axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "1996", "image": "synpic40426.jpg", "question": "Name one organ that is captured by this image.", "answer": "Rectum", "gt_answer": "intestines", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2001", "image": "synpic47020.jpg", "question": "What is wrong with the ventricles?", "answer": "Lateral and third ventricular hydrocephalus", "gt_answer": "Lateral and third ventricular hydrocephalus", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2003", "image": "synpic47020.jpg", "question": "What ventricular abnormalities are seen?", "answer": "Lateral and third ventricular hydrocephalus", "gt_answer": "Lateral and third ventricular hydrocephalus", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2005", "image": "synpic27646.jpg", "question": "Is there a localized mass?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2007", "image": "synpic27646.jpg", "question": "Is there a focal mass present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2035", "image": "synpic34054.jpg", "question": "Is there air trapped in the body?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2037", "image": "synpic34054.jpg", "question": "Is there free air present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2043", "image": "synpic29263.jpg", "question": "Are there pulmonary findings?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2045", "image": "synpic29263.jpg", "question": "Is there any abnormality in the lungs?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2082", "image": "synpic45364.jpg", "question": "Are there abnormal findings?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2084", "image": "synpic45364.jpg", "question": "Is anything not normal in the image?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2094", "image": "synpic24878.jpg", "question": "What is the condition?", "answer": "Diverticulitis", "gt_answer": "Diverticulitis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2096", "image": "synpic24878.jpg", "question": "What is the pathology?", "answer": "Diverticulitis", "gt_answer": "Diverticulitis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2121", "image": "synpic23648.jpg", "question": "In what plane was this image taken?", "answer": "axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2135", "image": "synpic52988.jpg", "question": "Is the heart enlarged?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2137", "image": "synpic52988.jpg", "question": "Is cardiomegaly present?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2143", "image": "synpic24967.jpg", "question": "What are the bright specks in the gallbladder", "answer": "Calcifications", "gt_answer": "Gallstones", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2144", "image": "synpic24967.jpg", "question": "Are gallstones identifiable?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2158", "image": "synpic28210.jpg", "question": "Is air present in the bowels?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2160", "image": "synpic28210.jpg", "question": "Is there bowel gas?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2166", "image": "synpic45699.jpg", "question": "What two tributaries of blood vessels are impacted?", "answer": "basilar artery and left posterior cerebral artery", "gt_answer": "left ACA and MCA", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2168", "image": "synpic45699.jpg", "question": "Which blood vessels are affected?", "answer": "Basilar artery and left MCA", "gt_answer": "left ACA and MCA", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2185", "image": "synpic52248.jpg", "question": "What organ is affected by pathology in this image?", "answer": "Brain", "gt_answer": "brain", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2187", "image": "synpic52248.jpg", "question": "What structures are involved?", "answer": "Basal Ganglia", "gt_answer": "Caudate, putamen, left parietal", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2203", "image": "synpic100176.jpg", "question": "Is there evidence of a pneumoperitoneum?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2205", "image": "synpic100176.jpg", "question": "Is there free air underneath the diaphragm?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2223", "image": "synpic27142.jpg", "question": "What organ system is shown?", "answer": "CNS", "gt_answer": "brain", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2224", "image": "synpic27142.jpg", "question": "What structure is depicted?", "answer": "Brain", "gt_answer": "brain", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2226", "image": "synpic22794.jpg", "question": "What pathology does the image represent", "answer": "Diverticulitis", "gt_answer": "kidney cyst", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2228", "image": "synpic22794.jpg", "question": "What is the mass most likely?", "answer": "Abscess", "gt_answer": "kidney cyst", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2254", "image": "synpic31757.jpg", "question": "Are the borders of the mass well-defined ?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2256", "image": "synpic31757.jpg", "question": "Are the borders of the mass well-defined and is the interior of the mass homogenous?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2257", "image": "synpic31757.jpg", "question": "is the interior of the mass homogenous?", "answer": "no", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2259", "image": "synpic31757.jpg", "question": "Is the mass well circumscribed?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2261", "image": "synpic31757.jpg", "question": "Is the mass homogenous?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2263", "image": "synpic31757.jpg", "question": "Is the mass well circumscribed and homogenous?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2268", "image": "synpic56061.jpg", "question": "How was the image taken?", "answer": "MRI", "gt_answer": "axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2269", "image": "synpic56061.jpg", "question": "What plane was used in this image?", "answer": "Axial", "gt_answer": "axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2310", "image": "synpic42210.jpg", "question": "What are the two humps\" at the base on the image signifying?\"", "answer": "Diaphragm", "gt_answer": "Diaphragm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2311", "image": "synpic25105.jpg", "question": "Are liver findings normal?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2313", "image": "synpic25105.jpg", "question": "Does the liver look normal?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2318", "image": "synpic23008.jpg", "question": "Is there air outside the bowel walls?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2320", "image": "synpic23008.jpg", "question": "Is pneumoperitoneum evident?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2328", "image": "synpic52932.jpg", "question": "What organ system is visualized?", "answer": "Chest", "gt_answer": "chest", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2333", "image": "synpic31962.jpg", "question": "Is the air under the diaphragm pathologic?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2335", "image": "synpic31962.jpg", "question": "Is there free air under the diaphragm?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2349", "image": "synpic33889.jpg", "question": "Is there biliary duct dilation?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2352", "image": "synpic57237.jpg", "question": "Which ventricle is the mass located in?", "answer": "4th ventricle", "gt_answer": "4th ventricle", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2369", "image": "synpic40596.jpg", "question": "Is this a normal liver?", "answer": "Yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2371", "image": "synpic27198.jpg", "question": "Is there contrast used?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2372", "image": "synpic34713.jpg", "question": "Is there contrast in the patient's arteries and veins?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2377", "image": "synpic38069.jpg", "question": "Is the lesion hyperdense?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2381", "image": "synpic47783.jpg", "question": "Is the air under the diaphragm pathologic?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2383", "image": "synpic47783.jpg", "question": "Is there free air under the diaphragm?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2391", "image": "synpic676.jpg", "question": "What modality is used to take this image?", "answer": "Xray", "gt_answer": "XR", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2406", "image": "synpic20260.jpg", "question": "Is the aorta size abnormal?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2408", "image": "synpic20260.jpg", "question": "Is the aorta dilated?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2413", "image": "synpic33481.jpg", "question": "Which lung lobe has the least opacities?", "answer": "Right lower lobe", "gt_answer": "Upper left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2417", "image": "synpic24248.jpg", "question": "Term for the enhancement of the luminal surface seen in the image?", "answer": "Necrosis", "gt_answer": "mucosal hyperemia", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2420", "image": "synpic34515.jpg", "question": "Is there contrast in the patient's small bowel?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2425", "image": "synpic30273.jpg", "question": "The hyperattenuating ovoid mass is lateral to what structure?", "answer": "The appendix", "gt_answer": "ascending colon", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2428", "image": "synpic19477.jpg", "question": "What do the two small hyperintensities indicate?", "answer": "nipple location", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2430", "image": "synpic42290.jpg", "question": "Is the abdominal aorta within normal size limits?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2448", "image": "synpic24878.jpg", "question": "Can the patient's encephalon be seen in this image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2452", "image": "synpic19782.jpg", "question": "Are the clavicles fractured?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2458", "image": "synpic34054.jpg", "question": "Which kidney has fluid around it?", "answer": "Right", "gt_answer": "Right", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2465", "image": "synpic23008.jpg", "question": "Is pneumo intestinalis present?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2475", "image": "synpic52248.jpg", "question": "Is this image abnormal?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2479", "image": "synpic56061.jpg", "question": "Were both sides affected?", "answer": "No", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2481", "image": "synpic28378.jpg", "question": "What is on the anterior wall of the right chest?", "answer": "Implantable cardioverter defibrillator (ICD)", "gt_answer": "Mediport", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2509", "image": "synpic51926.jpg", "question": "Is there hydronephrosis in the patient's kidneys?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2515", "image": "synpic25105.jpg", "question": "Are the kidney present?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2520", "image": "synpic27646.jpg", "question": "Is there an air-fluid level?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2524", "image": "synpic23989.jpg", "question": "Is there a chest tube placed?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2538", "image": "synpic39088.jpg", "question": "Is there evidence of pneumoperitoneum?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2545", "image": "synpic38630.jpg", "question": "Is this a contrast-enhanced CT?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2546", "image": "synpic12210.jpg", "question": "Are nodules present in both lungs?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2552", "image": "synpic42210.jpg", "question": "Where is the location of the mass?", "answer": "Right upper lobe", "gt_answer": "anterior mediastinum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2554", "image": "synpic19605.jpg", "question": "Are the structures in the pancreas cystic or solid?", "answer": "Cystic", "gt_answer": "Cystic", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2563", "image": "synpic29263.jpg", "question": "Is there an air-fluid level?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2568", "image": "synpic29771.jpg", "question": "Is there free air in the abdomen?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2581", "image": "synpic21734.jpg", "question": "How large is the mass?", "answer": "5 cm", "gt_answer": "5mm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2586", "image": "synpic16174.jpg", "question": "Are there EKG leads on this patient?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2592", "image": "synpic41325.jpg", "question": "Is this a normal image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2594", "image": "synpic17848.jpg", "question": "Are the nodules well circumscribed?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2596", "image": "synpic29219.jpg", "question": "Is this a normal image?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2598", "image": "synpic23571.jpg", "question": "Is the appendix enlarged?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2600", "image": "synpic57935.jpg", "question": "What image plane is this?", "answer": "Axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2603", "image": "synpic100176.jpg", "question": "What modality was used?", "answer": "X-ray", "gt_answer": "plain film", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2607", "image": "synpic32970.jpg", "question": "Is there air present under the diaphragm?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2611", "image": "synpic23130.jpg", "question": "Is this image normal or abnormal?", "answer": "Normal", "gt_answer": "Abnormal", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2617", "image": "synpic56344.jpg", "question": "What modality was used for this image?", "answer": "MRI - FLAIR", "gt_answer": "MRI", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2623", "image": "synpic38263.jpg", "question": "Where are the signals most intense?", "answer": "White matter", "gt_answer": "Frontal and Occipital", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2627", "image": "synpic56116.jpg", "question": "Where are the infarcts?", "answer": "Right Parietal Lobe", "gt_answer": "basal ganglia, cerebellum, cerebral cortex", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2632", "image": "synpic58902.jpg", "question": "Is there a shift of midline structures?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2642", "image": "synpic47196.jpg", "question": "Is there fat stranding?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2650", "image": "synpic51426.jpg", "question": "The hypointense nature of the hemorrhage signifies what in terms of the timeline?", "answer": "chronic", "gt_answer": "early hemorrhage", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2651", "image": "synpic21995.jpg", "question": "Is the spleen present?", "answer": "Yes", "gt_answer": "On the patient's left", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2652", "image": "synpic43648.jpg", "question": "Is the left kidney abnormal?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2660", "image": "synpic16810.jpg", "question": "Is there any adenopathy?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2662", "image": "synpic16407.jpg", "question": "Which side of the lungs are hyperinflated?", "answer": "Both sides", "gt_answer": "Bilateral lungs", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2682", "image": "synpic59126.jpg", "question": "Are the bronchial airways enlarged?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2691", "image": "synpic52282.jpg", "question": "What type of MRI modality is used?", "answer": "DWI", "gt_answer": "DWI Diffusion weighted", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2702", "image": "synpic55948.jpg", "question": "Is this a normal image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2710", "image": "synpic55583.jpg", "question": "Is there cortical atrophy?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2714", "image": "synpic47974.jpg", "question": "Are the hepatic lesions ring enhancing?", "answer": "Yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2716", "image": "synpic26697.jpg", "question": "What image modality is used?", "answer": "CT", "gt_answer": "CT", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2721", "image": "synpic26764.jpg", "question": "Are the costophrenic angles preserved?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2724", "image": "synpic25587.jpg", "question": "Is the right diaphragm visualized?", "answer": "Yes", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2726", "image": "synpic31232.jpg", "question": "Is the abdominal aorta enlarged?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2731", "image": "synpic53228.jpg", "question": "Is there hilar lymphadenopathy?", "answer": "yes", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2735", "image": "synpic25821.jpg", "question": "Is the gastric bubble shown on the left or right side of the patient?", "answer": "Right", "gt_answer": "Right side", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2741", "image": "synpic32962.jpg", "question": "Where is the opacity located?", "answer": "Right lung", "gt_answer": "Right of the midline, superior to the right hilum", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2745", "image": "synpic32084.jpg", "question": "Is there evidence of rib fracture?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2752", "image": "synpic53867.jpg", "question": "How big is the mass in cm?", "answer": "3.5cm", "gt_answer": "2.5cm x 1.7cm x 1.6cm", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2770", "image": "synpic38531.jpg", "question": "Are pleural opacities located on the left, right, or both sides of the lung?", "answer": "Both sides", "gt_answer": "Both", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2771", "image": "synpic38531.jpg", "question": "Are the pleural opacities bilateral or unilateral?", "answer": "Bilateral", "gt_answer": "Bilateral", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2788", "image": "synpic31232.jpg", "question": "Is the appendix non-enlarged?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2790", "image": "synpic31232.jpg", "question": "Is the appendix normal in size?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2817", "image": "synpic22828.jpg", "question": "Is this patient in a supine position?", "answer": "yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2818", "image": "synpic22828.jpg", "question": "Is the patient lying supine?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2821", "image": "synpic100228.jpg", "question": "What is the location of the three circular opacities?", "answer": "Right hemidiaphragm", "gt_answer": "Stomach", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2823", "image": "synpic100228.jpg", "question": "Where are the three circular opacities located?", "answer": "Stomach", "gt_answer": "Stomach", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2834", "image": "synpic40500.jpg", "question": "Is this an axial view of the brain?", "answer": "yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2837", "image": "synpic39141.jpg", "question": "Does the liver contain at least one hypodensity?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2839", "image": "synpic39141.jpg", "question": "Is there a hypodensity located in the liver?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2845", "image": "synpic22828.jpg", "question": "Was this image taken by x-ray?", "answer": "no", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2878", "image": "synpic60703.jpg", "question": "How is the artifact in this image categorized?", "answer": "Motion", "gt_answer": "Motion", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2880", "image": "synpic60703.jpg", "question": "What type of artifact is shown in this image?", "answer": "Motion", "gt_answer": "Motion", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2902", "image": "synpic56841.jpg", "question": "Is this an axial or saggital view of the brain?", "answer": "axial", "gt_answer": "Axial", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2903", "image": "synpic56841.jpg", "question": "What cross section of the brain is this image?", "answer": "axial", "gt_answer": "Axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2904", "image": "synpic32727.jpg", "question": "Did this patient receive IV contrast?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2905", "image": "synpic32727.jpg", "question": "Was this patient given IV contrast?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2938", "image": "synpic9872.jpg", "question": "Is this a T1 weighted, T2 weighted, or FLAIR image?", "answer": "FLAIR", "gt_answer": "FLAIR", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2939", "image": "synpic9872.jpg", "question": "What is the imaging modality?", "answer": "MRI - T2 weighted", "gt_answer": "MR-FLAIR", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2940", "image": "synpic22828.jpg", "question": "What are the hyperdense lesions noted at the edges of the aorta?", "answer": "Calcification", "gt_answer": "Calcified atherosclerosis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2942", "image": "synpic22828.jpg", "question": "What are the hyperintensities surrounding the aorta?", "answer": "Phrenic nerves", "gt_answer": "Calcified atherosclerosis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2949", "image": "synpic26764.jpg", "question": "Are the lungs hyperinflated?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2951", "image": "synpic26764.jpg", "question": "Is there hypoinflation or hyperinflation of the lung", "answer": "Hyperinflation", "gt_answer": "Hyperinflation", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2952", "image": "synpic38531.jpg", "question": "Does the left hemidiaphragm appear flat?", "answer": "Yes", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2954", "image": "synpic38531.jpg", "question": "Is there flattening of the left hemidiaphragm?", "answer": "No", "gt_answer": "Yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2957", "image": "synpic23571.jpg", "question": "Are the small bubbles of air seen normal or abnormal?", "answer": "Normal", "gt_answer": "abnormal", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2958", "image": "synpic23571.jpg", "question": "The small bubbles of air seen in the lumen are normal or abnormal?", "answer": "Normal", "gt_answer": "abnormal", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "2970", "image": "synpic31928.jpg", "question": "What is the sequence of this MRI?", "answer": "T2", "gt_answer": "T2-weighted", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2987", "image": "synpic47191.jpg", "question": "What pathology is seen in this image?", "answer": "Diverticulitis", "gt_answer": "soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "2989", "image": "synpic47191.jpg", "question": "What is wrong with the patient's scan?", "answer": "Diverticulitis", "gt_answer": "soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3001", "image": "synpic53574.jpg", "question": "Are the sulci abnormal?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3003", "image": "synpic53574.jpg", "question": "Do the sulci look abnormal in this image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3015", "image": "synpic60543.jpg", "question": "The image probably had what incidental finding?", "answer": "Pituitary adenoma", "gt_answer": "cavum vergae", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3017", "image": "synpic60543.jpg", "question": "What was probably found incidentally on this image?", "answer": "right subdural hematoma", "gt_answer": "cavum vergae", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3026", "image": "synpic31116.jpg", "question": "Is this a CT or an MRI?", "answer": "MRI", "gt_answer": "MRI", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3027", "image": "synpic31116.jpg", "question": "Was a CT or MRI used to take the above image?", "answer": "MRI", "gt_answer": "MRI", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3030", "image": "synpic42951.jpg", "question": "This image is taken in what plane?", "answer": "axial", "gt_answer": "axial", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3055", "image": "synpic31928.jpg", "question": "Are the ventricles an abnormal size?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3057", "image": "synpic31928.jpg", "question": "Is the size of the ventricles abnormal?", "answer": "No", "gt_answer": "no", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3059", "image": "synpic25587.jpg", "question": "Is there any tracheal deviation present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3061", "image": "synpic25587.jpg", "question": "Is the trachea deviated in this image?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3063", "image": "synpic43609.jpg", "question": "This image is consistent with what condition?", "answer": "Diverticulitis", "gt_answer": "appendicitis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3064", "image": "synpic43609.jpg", "question": "What condition does the patient have?", "answer": "Diverticulitis", "gt_answer": "appendicitis", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3084", "image": "synpic23571.jpg", "question": "Where Is there obstruction present?", "answer": "proximal aspect of the appendix", "gt_answer": "proximal aspect of the appendix", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3086", "image": "synpic23571.jpg", "question": "Where is obstruction present, if any?", "answer": "proximal aspect of the appendix", "gt_answer": "proximal aspect of the appendix", "answer_type": "OPEN", "dataset": "vqa_rad"}
+{"question_id": "3132", "image": "synpic47191.jpg", "question": "Is the GI tract is highlighted by contrast?", "answer": "Yes", "gt_answer": "yes", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3136", "image": "synpic676.jpg", "question": "Do you see cardiomegaly?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}
+{"question_id": "3138", "image": "synpic676.jpg", "question": "Is there cardiomegaly present?", "answer": "No", "gt_answer": "No", "answer_type": "CLOSED", "dataset": "vqa_rad"}

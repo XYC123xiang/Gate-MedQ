@@ -1,0 +1,11 @@
+{
+ "file_name": "vqarad_test.json",
+ "exact_match_score": 29.227188081936685,
+ "f1_score": 26.855546687948923,
+ "precision": 29.227188081936685,
+ "recall": 25.99627560521415,
+ "bleu_score": 6.9198284863562876,
+ "yes_no_accuracy": 79.04411764705883,
+ "num_samples": 451,
+ "elapsed_sec": 130.0570845603943
+}

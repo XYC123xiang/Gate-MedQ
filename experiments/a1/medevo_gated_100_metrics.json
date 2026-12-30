@@ -1,0 +1,31 @@
+{
+ "n": 100,
+ "mode": "open_only",
+ "initial": {
+  "file_name": "initial",
+  "exact_match_score": 41.50000000000001,
+  "f1_score": 40.85454545454546,
+  "precision": 42.50000000000001,
+  "recall": 40.27619047619047,
+  "bleu_score": 11.815790144560905,
+  "yes_no_accuracy": 88.0
+ },
+ "repaired": {
+  "file_name": "repaired",
+  "exact_match_score": 45.83333333333333,
+  "f1_score": 45.154545454545456,
+  "precision": 46.83333333333333,
+  "recall": 44.67619047619048,
+  "bleu_score": 12.908951845672947,
+  "yes_no_accuracy": 84.0
+ },
+ "gated_open_only": {
+  "file_name": "gated_open_only",
+  "exact_match_score": 45.83333333333333,
+  "f1_score": 45.154545454545456,
+  "precision": 46.83333333333333,
+  "recall": 44.67619047619048,
+  "bleu_score": 12.908951845672947,
+  "yes_no_accuracy": 88.0
+ }
+}

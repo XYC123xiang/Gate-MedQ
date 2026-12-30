@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_quality_occlusion.json",
+ "exact_match_score": 45.24444444444445,
+ "f1_score": 45.333333333333336,
+ "precision": 46.13333333333333,
+ "recall": 45.766666666666666,
+ "bleu_score": 14.99000517603558,
+ "yes_no_accuracy": 86.0,
+ "num_samples": 100,
+ "elapsed_sec": 25.47723960876465
+}

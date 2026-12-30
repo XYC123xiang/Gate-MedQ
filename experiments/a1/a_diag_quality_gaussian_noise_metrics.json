@@ -1,0 +1,11 @@
+{
+ "file_name": "diag_quality_gaussian_noise.json",
+ "exact_match_score": 57.06666666666666,
+ "f1_score": 55.394372294372296,
+ "precision": 58.06666666666666,
+ "recall": 54.342857142857135,
+ "bleu_score": 17.546976119958234,
+ "yes_no_accuracy": 90.0,
+ "num_samples": 100,
+ "elapsed_sec": 25.40310025215149
+}
