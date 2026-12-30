@@ -13,7 +13,7 @@ GATE-MedQ 是 MML-2026 多模态学习课程大作业（第 3 组，自选模块
 - 任务：SLAKE-EN / VQA-RAD 医学视觉问答（Closed accuracy / Open recall）
 - 评测协议：MMedPO `eval_vqa.py`（CLOSED = gt-in-pred yes/no accuracy，OPEN = token recall）
 - 作者：项骐（Xiang Qi），智能科学与技术（2）班，学号 2024337621162
-- 报告与图表：见 [`report/`](report/) 与 [`figures/`](figures/)
+- 完整报告与图表不进入本仓库（仅保留与实验过程相关的代码、数据与记录），报告以课程提交版本为准
 
 ---
 
@@ -58,7 +58,7 @@ GATE-MedQ 是 MML-2026 多模态学习课程大作业（第 3 组，自选模块
    把 `kg_text` 交给模型再答一次；检索只匹配问题中显式出现的 head，不使用 gold triple。
 5. **前序阶段（legacy）**：MedQConflict 阶段的 MMedPO-style DPO、QC-MMedPO、
    MedEvo 轻量修复、MoMKD 检索记忆、质量 agent 等保存在
-   `experiments/legacy_medqconflict/` 与 `report/legacy_medqconflict/`，作为历史
+   `experiments/legacy_medqconflict/` 与 `notes/`，作为历史
    消融与复现资料保留，不属于最终主路径。
 
 ---
@@ -69,7 +69,7 @@ GATE-MedQ 是 MML-2026 多模态学习课程大作业（第 3 组，自选模块
 Gate-MedQ/
 ├─ README.md                    本文件
 ├─ requirements.txt             依赖
-├─ code/                        训练、评测、图与报告生成脚本（含 third_party/）
+├─ code/                        训练、评测与实验分析脚本（含 third_party/）
 │  ├─ train_sft.py / train_dpo.py        QLoRA SFT / DPO 入口
 │  ├─ eval_model.py / common.py          评测与公共模型、数据工具
 │  ├─ run_sft_7b.sh                      7B 共享底座 SFT
@@ -81,7 +81,6 @@ Gate-MedQ/
 │  ├─ eval_gated_medevo.py               MedEvo 门控评测
 │  ├─ learned_constraint_verifier.py     学习式 KG/约束 verifier（负结果）
 │  ├─ eval_closed_prompt.py              closed prompt 消融
-│  ├─ build_A_report.py / build_gate_*.py / make_*_figure.py
 │  └─ third_party/{MMedPO,MedEvo,MoMKD}  官方代码（参考 / 二次开发）
 ├─ data/
 │  └─ processed/                清洗后的 train/val/test JSON、KG 版本、DPO 对、诊断 JSON、data_audit.json
@@ -89,8 +88,6 @@ Gate-MedQ/
 │  ├─ a1/                       A 线逐题预测 JSONL、metrics、训练/评测日志
 │  └─ legacy_medqconflict/      前序 MedQConflict 阶段的 metrics / 日志 / quality agent
 ├─ notes/                       实验记录与设计笔记（A1_experiment_record.md、results_7b.md、data_audit.md 等）
-├─ figures/                     A 线报告图（PNG + 可编辑 PPTX）
-└─ report/                      A 线最终报告（8 页 PDF + 可编辑 DOCX）、实验记录、前序 MedQConflict 报告
 ```
 
 **未包含在本仓库的项**（体积原因，完整包内保留）：
@@ -98,7 +95,7 @@ Gate-MedQ/
 - `data/raw/`：SLAKE / VQA-RAD 原始图像与原始 JSON（约 687 MB）
 - `experiments/legacy_server_results/`：前序服务器完整结果归档（约 106 MB）
 - `models/qwen25vl_processor/`：processor / tokenizer 快照（约 11 MB）
-- `task/`、`proposal/`：课程任务书与早期 proposal
+- `task/`、`proposal/`、`report/`、`figures/`：课程任务书、早期 proposal 与报告/图表（实验报告另行提交）
 - 模型权重（Qwen2.5-VL-7B/3B）与 7B LoRA adapter 权重
 
 原始数据可从 SLAKE / VQA-RAD 官方渠道下载；`data/processed/` 已包含本实验使用的
